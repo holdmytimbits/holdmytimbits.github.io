@@ -3,9 +3,9 @@
   const root = document.getElementById("docks-stage");
   if (!root) return;
   const ROOMS = [
-    { key: "bedroom", name: "Bedroom", tex: "Raised dots", routine: "Getting dressed, the evening wind-down, and a warm night light.", ring: "#35c184", light: "Green: Alex can run this one alone." },
-    { key: "bathroom", name: "Bathroom", tex: "Ribs", routine: "Bath time and teeth, step by step, in Mum’s voice.", ring: "#F2A33A", light: "Amber: a person must stay." },
-    { key: "kitchen", name: "Kitchen", tex: "Waves", routine: "Meals, a snack, and medicine at the right time.", ring: "#35c184", light: "Green: this one can run alone." }
+    { key: "bedroom", name: "Bedroom", tex: "Raised dots", feel: "Small raised bumps in a grid.", routine: "Getting dressed, the evening wind-down, and a warm night light.", ring: "#35c184", light: "Green: Alex can run this one alone." },
+    { key: "bathroom", name: "Bathroom", tex: "Ribs", feel: "Straight ridges side by side, which also grip a wet counter.", routine: "Bath time and teeth, step by step, in Mum’s voice.", ring: "#F2A33A", light: "Amber: a person must stay." },
+    { key: "kitchen", name: "Kitchen", tex: "Waves", feel: "Soft rolling waves.", routine: "Meals, a snack, and medicine at the right time.", ring: "#35c184", light: "Green: this one can run alone." }
   ];
   const W = 400, DY = 286; // room width, top of each dock
   const ink = "#3d3833";
@@ -53,7 +53,7 @@
         <rect x="-36" y="-36" width="72" height="72" rx="16" fill="#EE7A2F"/>${glyph[i]}
         <g fill="#EE7A2F"><circle cx="-12" cy="50" r="4"/><circle cx="0" cy="50" r="4" opacity=".4"/><circle cx="12" cy="50" r="4" opacity=".4"/></g>
       </g>
-      <g transform="translate(${DOCKX[i]} 0)">${dock(i)}</g>
+      <g transform="translate(${DOCKX[i]} 0)">${dock(i)}<text x="0" y="${DY + 44}" class="tlabel" text-anchor="middle">${r.tex}</text></g>
       <text x="24" y="40" class="rname">${r.name}</text>
     </g>`;
   });
@@ -79,7 +79,7 @@
     rooms.forEach((r, k) => r.classList.toggle("on", k === i));
     btns.forEach((b, k) => b.setAttribute("aria-selected", k === i));
     ring.setAttribute("stroke", ROOMS[i].ring);
-    cap.innerHTML = `<b>${ROOMS[i].name} dock, ${ROOMS[i].tex.toLowerCase()}.</b> ${ROOMS[i].routine} <span>${ROOMS[i].light}</span>`;
+    cap.innerHTML = `<b>${ROOMS[i].name} dock, ${ROOMS[i].tex.toLowerCase()}.</b> ${ROOMS[i].routine} <span>Texture: ${ROOMS[i].feel}</span><span>${ROOMS[i].light}</span>`;
   }
   function go(i) {
     if (i === cur) return;
@@ -95,15 +95,13 @@
     cur = i;
     a.onfinish = () => { tomo.style.transform = `translate(${x2}px, 0px)`; a.cancel(); land(i); };
   }
-  function auto() { timer = setInterval(() => go((cur + 1) % 3), 4200); }
-  btns.forEach((b, i) => b.addEventListener("click", () => { clearInterval(timer); timer = null; go(i); }));
+  let visible = false, resumeAt = 0;
+  function tick() { if (visible && Date.now() >= resumeAt) go((cur + 1) % 3); }
+  btns.forEach((b, i) => b.addEventListener("click", () => { resumeAt = Date.now() + 9000; go(i); }));
   go(0);
-  if (!still && "IntersectionObserver" in window) {
-    const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting && !timer && btns.every(b => !b.dataset.picked)) auto();
-      if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
-    }), { threshold: .4 });
-    io.observe(root);
-    btns.forEach(b => b.addEventListener("click", () => { b.dataset.picked = 1; }));
+  if (!still) {
+    setInterval(tick, 3800);
+    if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => { visible = e.isIntersecting; }), { threshold: .25 }).observe(root);
+    else visible = true;
   }
 })();
