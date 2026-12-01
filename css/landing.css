@@ -132,17 +132,17 @@ a { color: inherit; }
 .intro .team { display: block; color: var(--ink); }
 .intro-sub { font-family: var(--display); font-weight: 500; color: var(--teal); font-size: clamp(1.2rem, 2.1vw, 1.9rem); letter-spacing: -0.015em; line-height: 1.3; max-width: 34ch; margin: 1.25rem 0 0; }
 
-.chain { position: relative; max-width: 940px; margin: clamp(1.25rem, 3vw, 2rem) auto 0; }
+.chain { position: relative; max-width: 1120px; margin: clamp(1.25rem, 3vw, 2rem) auto 0; }
 .figures { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); }
 .figure { display: block; width: 100%; height: auto; overflow: visible; }
 .thread { position: absolute; z-index: 0; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .thread path { fill: none; stroke: var(--tomato); stroke-width: 6; stroke-linecap: round; }
 .passed-lantern { position: absolute; z-index: 2; width: clamp(34px, 5vw, 60px); transform: translate(-50%, 0); pointer-events: none; }
 
-.cards { list-style: none; padding: 0; margin: 1.5rem auto 0; max-width: 1040px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.cards { list-style: none; padding: 0; margin: 1.5rem auto 0; max-width: 1240px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
 .card { border-top: 8px solid var(--c); padding-top: .9rem; }
 .card h2 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: 1.35rem; line-height: 1.15; margin: 0; }
-.card .role { color: var(--teal); font-weight: 600; margin: .2rem 0 .6rem; font-size: .98rem; }
+.card .role { color: var(--teal); font-weight: 600; margin: .2rem 0 .6rem; font-size: clamp(.68rem, 1.22vw, .98rem); white-space: nowrap; }
 .card .bio { margin: 0 0 .8rem; font-size: .95rem; line-height: 1.55; }
 .card .where { margin: 0 0 .5rem; font-size: .95rem; }
 .card .uni, .card .city { margin: 0; font-size: .92rem; line-height: 1.45; color: var(--ink-soft); }
@@ -157,7 +157,7 @@ a { color: inherit; }
 .topnav a { color: var(--teal); text-decoration: none; font-weight: 600; }
 .topnav a:hover { text-decoration: underline; }
 
-@media (max-width: 860px) { .cards { grid-template-columns: 1fr 1fr; gap: 1.75rem 1.25rem; } }
+@media (max-width: 860px) { .cards { grid-template-columns: 1fr 1fr; gap: 1.75rem 1.25rem; } .card .role { font-size: .98rem; white-space: normal; } }
 @media (max-width: 480px) { .cards { grid-template-columns: 1fr; } }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
