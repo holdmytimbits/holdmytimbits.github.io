@@ -27,7 +27,24 @@
       Your browser can’t play this video. Read the story below instead.
     </video>
     <p class="watch-note">Watch it with sound in two and a half minutes, or read it below at your own pace.</p>
-    <p class="watch-note">Privacy: <a href="product.html#assurance">how Tomo keeps the home private</a> &middot; <a href="product.html#restroom-privacy">privacy in the restroom</a></p>
+    <p class="pv-line"><span class="pv" tabindex="0" role="button" aria-describedby="pv-tip">Privacy, including the restroom<span id="pv-tip" class="pv-tip" role="tooltip">
+      <strong>Privacy you can see</strong>
+      <span>The camera has a physical cover. Closed means nothing is recorded, and anyone in the room can tell.</span>
+      <span>In the restroom the cover stays shut unless a carer opens it.</span>
+      <span>It records only when the parent presses record.</span>
+      <span>Voice and routines stay on the robot. No account, no cloud.</span>
+      <span>A lock switch stops it being used by mistake.</span>
+    </span></span></p>
+    <style>
+      .pv-line{text-align:center;margin:.35rem 0 0;font-size:.78rem;color:var(--ink-soft)}
+      .pv{position:relative;display:inline-block;cursor:help;text-decoration:underline dotted;text-underline-offset:3px;outline-offset:3px}
+      .pv-tip{position:absolute;left:50%;top:calc(100% + 8px);transform:translate(-50%,4px);width:min(300px,86vw);padding:12px 14px;border-radius:12px;background:var(--card,#FAF6EE);color:var(--ink);border:1px solid var(--line,#D8CEBC);box-shadow:0 12px 34px rgba(0,0,0,.14);font-size:.8rem;line-height:1.4;text-align:left;text-decoration:none;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:60}
+      .pv-tip strong{display:block;margin-bottom:6px;font-size:.84rem}
+      .pv-tip span{display:block;padding-left:12px;position:relative;margin-top:4px}
+      .pv-tip span::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;border-radius:50%;background:var(--teal,#2F7F8A)}
+      .pv:hover .pv-tip,.pv:focus .pv-tip,.pv:focus-within .pv-tip{opacity:1;visibility:visible;transform:translate(-50%,0)}
+      @media (prefers-reduced-motion:reduce){.pv-tip{transition:none}}
+    </style>
   </section>
 
   <section class="reel-wrap" aria-labelledby="reel-title">
