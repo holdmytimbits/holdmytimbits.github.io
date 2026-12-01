@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get to know Tomo: The Successor | Hold my Timbits</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 72%22 fill=%22none%22 stroke=%22%232B2B29%22 stroke-width=%224%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M32 6C46 6 52 26 52 40C52 52 43 58 32 58C21 58 12 52 12 40C12 26 18 6 32 6Z%22 fill=%22%23F1EBE0%22/%3E%3Crect x=%2221%22 y=%2222%22 width=%2222%22 height=%229%22 rx=%224.5%22/%3E%3Cpath d=%22M13.5 44Q32 49 50.5 44%22/%3E%3Cpath d=%22M10 63Q32 70 54 63%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,500&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F1EBE0;--paper-2:#E9E1D3;--card:#FAF6EE;--grey:#8E908B;--red:#C2321F;--tomato:#E0452B;--teal:#2F7F8A;--ink:#2B2B29;--ink-soft:#5D5C58;--mustard:#F2B52E;--green:#1F6B4F;--orange:#EE7A2F;--line:#D8CEBC;--display:"Fraunces",Georgia,serif;--text:"Figtree","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:18px;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(241,235,224,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:60px}
+nav .brand{font-family:var(--display);font-weight:800;font-size:20px;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;font-size:15px;font-weight:500}
+nav .links a{text-decoration:none;color:var(--ink-soft)}
+nav .links a:hover{color:var(--ink)}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+h1{font-weight:800;font-size:clamp(40px,7vw,72px);color:var(--tomato);letter-spacing:-.01em}
+h2{font-weight:800;font-size:clamp(30px,4.4vw,44px)}
+h3{font-weight:700;font-size:22px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin:0 0 10px}
+.lede{font-size:clamp(18px,2.2vw,22px);color:var(--ink-soft);max-width:680px}
+section{padding:84px 0;border-top:1px solid var(--line)}
+.hero{border-top:0;padding:56px 0 64px;text-align:center}
+.hero .lede{margin:18px auto 26px}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:999px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:hover{background:var(--ink-soft);color:var(--paper);border-color:var(--ink-soft)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+video{width:100%;display:block;border-radius:16px;border:1px solid var(--line);background:#e9e2d6;margin-top:36px}
+.grid{display:grid;gap:18px;margin-top:30px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:transparent;border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{margin:8px 0 0;color:var(--ink-soft);font-size:16.5px}
+.dot{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;margin-bottom:14px;font-family:var(--display);font-weight:700;color:var(--ink)!important;background:transparent!important;border:1.5px solid var(--ink)}
+.who{display:flex;gap:14px;align-items:flex-start}
+.who .dot{flex:none;margin:0}
+.who small{display:block;color:var(--grey);font-weight:600}
+.tablewrap{overflow-x:auto;margin-top:26px;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:16px}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--grey);font-weight:600}
+tr:last-child td{border-bottom:0}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.ok{border:1px solid var(--line);color:var(--ink-soft)}.fix{background:var(--ink);color:var(--paper)}.set{border:1px dashed var(--ink-soft);color:var(--ink)}
+.note{font-size:15px;color:var(--grey);border-left:2px solid var(--line);padding:2px 0 2px 14px;margin-top:22px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;margin-top:30px}
+.drawing{border:1px solid var(--line);border-radius:14px;padding:14px}
+.drawing svg{width:100%;height:auto;display:block}
+.scenes img{width:100%;display:block;border-radius:14px;border:1px solid var(--line)}
+.scenes figcaption{font-size:15.5px;color:var(--ink-soft);margin-top:8px}
+figure{margin:0}
+ul.clean{list-style:none;padding:0;margin:14px 0 0}
+ul.clean li{padding:9px 0 9px 26px;position:relative;border-bottom:1px dashed var(--line)}
+ul.clean li:last-child{border-bottom:0}
+ul.clean li::before{content:"";position:absolute;left:5px;top:21px;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+ol.steps li{counter-increment:s;border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 64px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--ink);color:var(--ink);display:grid;place-items:center;font-weight:600}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;margin-top:30px}
+.flow .arrow{align-self:center;font-size:26px;color:var(--grey)}
+.buy{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;border:1.5px solid var(--ink);border-radius:18px;padding:34px;margin-top:30px}
+.buy h3{font-size:30px}
+.buy p{color:var(--ink-soft);margin:10px 0 0}
+.buy .price{font-family:var(--display);font-weight:800;font-size:56px;color:var(--ink);line-height:1}
+.buy .soon{display:inline-block;margin-top:16px;border:1px dashed var(--ink-soft);border-radius:999px;padding:10px 18px;font-weight:600;color:var(--ink-soft)}
+.end{text-align:center}
+.end h2{color:var(--tomato);font-size:clamp(34px,5.4vw,56px)}
+footer{padding:26px 0 50px;font-size:14.5px;color:var(--ink-soft);text-align:center}
+@media (max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}.g2,.split,.buy{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow .arrow{transform:rotate(90deg);justify-self:center}section{padding:54px 0}}
+@media (max-width:520px){.g3,.g4{grid-template-columns:1fr}body{font-size:17px}nav .links{gap:14px}}
+
+nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;height:64px;max-width:1240px}
+nav .end-links{justify-content:flex-end}
+nav .links a{color:var(--ink);font-weight:500}
+nav{background:rgba(246,244,239,.9);border-bottom:0}
+.hero{padding:0;text-align:left;border-top:0;background:radial-gradient(520px 360px at 100% 0%,rgba(222,238,206,.75),transparent 70%),radial-gradient(420px 300px at 86% 8%,rgba(250,240,190,.55),transparent 70%),var(--paper)}
+.land{max-width:1240px;display:grid;grid-template-columns:1fr minmax(320px,420px) 1fr;gap:56px;align-items:center;min-height:min(800px,calc(100vh - 64px));padding-top:28px;padding-bottom:44px}
+h1.big{font-family:var(--display);font-weight:800;color:var(--ink);font-size:clamp(38px,4.3vw,62px);letter-spacing:-.03em;line-height:1.06;white-space:nowrap}
+.ring{position:relative;display:inline-block;padding:0 .12em}
+.ring svg{position:absolute;inset:-12% -8% -22% -8%;width:116%;height:134%;fill:none;stroke:#7FB5A0;stroke-width:3;overflow:visible}
+.arr{color:#7FB5A0;font-weight:500;margin-left:.12em}
+.price{font-size:34px;font-weight:500;margin:26px 0 14px;letter-spacing:-.01em}
+.price small{font-size:14px;color:var(--grey);font-weight:500;margin-left:8px}
+.desc{font-size:16px;color:var(--ink-soft);max-width:300px;margin:0 0 26px}
+.row.left{justify-content:flex-start;align-items:center}
+.circle{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;text-decoration:none;font-size:18px}
+.circle:hover{background:var(--ink);color:var(--paper)}
+.stage{position:relative;height:620px}
+.arch{position:absolute;left:7%;right:7%;top:5%;bottom:13%;background:#AAB6B5;border-radius:999px 999px 0 0}
+.swirl{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:1.4}
+.swirl circle{fill:#fff;stroke:none;opacity:.92}
+.bot{position:absolute;left:50%;bottom:-9%;width:128%;transform:translateX(-50%)}
+.bot img{position:relative;display:block;width:100%;transition:filter .5s}
+.halo{position:absolute;left:18%;right:18%;top:22%;bottom:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,196,120,.6),rgba(255,196,120,0) 100%);opacity:0;transition:opacity .6s}
+.glow{position:absolute;display:block;height:5%;border-radius:50%;border:0 solid transparent;border-bottom:5px solid #FFE2B0;filter:blur(1.5px) drop-shadow(0 0 10px rgba(255,176,84,.95)) drop-shadow(0 0 26px rgba(255,160,70,.7));opacity:0;transition:opacity .6s}
+.gl1{left:29.7%;width:40.7%;top:47.6%}.gl2{left:33.2%;width:33.5%;top:64.9%}
+.stage:hover .glow,.stage:hover .halo{opacity:1}.stage:hover .bot img{filter:brightness(1.04) saturate(1.05) sepia(.08)}
+.lead{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#2B2B29;stroke-width:1.4;stroke-linecap:round;pointer-events:none}
+.tag{position:absolute;display:flex;align-items:center;gap:9px;background:#fff;border-radius:999px;padding:8px 16px 8px 9px;font-size:13px;color:var(--ink-soft);box-shadow:0 10px 28px rgba(40,40,30,.10);white-space:nowrap}
+.tag b{color:var(--ink);font-weight:600}
+.tag i{width:26px;height:26px;border-radius:50%;display:block;flex:none}
+.tag i.o{border:1.5px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 5px)}
+.t1{left:-14%;top:40%}.t2{right:-9%;top:27%}.t3{left:-10%;bottom:8%}
+.r details{border-bottom:1px solid var(--line);padding:17px 0}
+.r summary{list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:19px;color:var(--grey);cursor:pointer;font-weight:500}
+.r summary::-webkit-details-marker{display:none}
+.r summary::after{content:"+";font-size:22px;font-weight:400}
+.r details[open] summary{color:var(--ink);font-weight:600}
+.r details[open] summary::after{content:"\2013"}
+.r details p{margin:12px 0 0;font-size:15.5px;color:var(--ink-soft);max-width:300px}
+.r{max-width:320px;justify-self:end;width:100%}
+.filmsec{border-top:0}
+.filmsec video{margin-top:26px}
+@media (max-width:960px){.lead{display:none}.land{grid-template-columns:1fr;gap:26px;min-height:0}.stage{height:520px;max-width:420px;width:100%;margin:0 auto}.r{justify-self:stretch;max-width:none}.desc,.r details p{max-width:none}.t1{left:0}.t2{right:0}.t3{left:2%}nav .wrap{grid-template-columns:auto 1fr;gap:14px}nav .mark{order:-1}nav .end-links{display:none}}
+.price{margin:6px 0 2px!important}.afford{font-size:14.5px;font-weight:600;color:var(--ink);margin:0 0 14px}
+.soonline{display:inline-block;margin:26px 0 6px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);border:1px solid var(--ink-soft);border-radius:999px;padding:6px 14px}
+.launch{margin:34px 0 0;font-family:var(--display);font-weight:700;font-size:24px}
+
+button.btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+button.btn.ghost{border:1.5px solid var(--ink)}
+.xv{position:fixed;inset:0;z-index:30;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center}
+.xv[hidden]{display:none}
+.xv-stage{position:relative;width:min(94vw,1000px);height:min(84vh,780px)}
+.xv-stage canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.xv-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.xl{position:absolute;transform:translateY(-50%);padding-left:52px;font-size:13.5px;line-height:1.25;white-space:nowrap;transition:opacity .3s}
+.xl::before{content:"";position:absolute;left:0;top:50%;width:44px;border-top:1px solid var(--ink)}
+.xl b{display:block;font-weight:600}.xl span{color:var(--ink-soft);font-size:12.5px}
+.xv-close{position:absolute;top:18px;right:20px;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font-size:22px;line-height:1;cursor:pointer}
+.xv-bar{position:absolute;left:0;right:0;bottom:16px;display:flex;gap:14px;justify-content:center;align-items:center;font-size:14px;color:var(--ink-soft)}
+.xv-title{position:absolute;top:22px;left:26px;font-family:var(--display);font-weight:700;font-size:22px}
+@media (max-width:700px){.xl span{display:none}.xl{font-size:12px;padding-left:30px}.xl::before{width:24px}}
+
+.costgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start;margin-top:34px}
+.h3big{font-size:30px}
+.small{font-size:15.5px;color:var(--ink-soft);margin:10px 0 0}
+.bar{display:flex;gap:3px;height:18px;margin:22px 0 14px}.bar span{display:block}.bar span:first-child{border-radius:9px 0 0 9px}.bar span:last-child{border-radius:0 9px 9px 0}
+dl{margin:0}
+.cost>div{display:flex;justify-content:space-between;gap:16px;padding:9px 0 9px 22px;font-size:16.5px;color:var(--ink-soft)}
+.cost dd,.pay dd{margin:0}
+.cost .head{padding-left:0;margin-top:8px;font-weight:600;color:var(--ink)}
+.cost .head i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:10px}
+.cost .total{padding-left:0;margin-top:8px;border-top:2px solid var(--ink);font-weight:600;color:var(--ink);font-size:18px}
+.paybox{border:1.5px solid var(--ink);border-radius:18px;padding:30px}
+.pay>div{display:grid;grid-template-columns:86px 1fr;gap:10px;align-items:baseline;padding:10px 0}
+.pay dt{font-family:var(--display);font-weight:800;font-size:26px}
+.pay{margin:14px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.paybox p{margin:0 0 12px}
+.mk{display:grid;grid-template-columns:190px 1fr;gap:22px 24px;align-items:center;margin-top:34px}
+.mk h3{color:var(--ink-soft);font-size:21px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:15.5px;color:var(--ink-soft);line-height:1.35}
+.chips b{display:block;color:var(--ink);font-weight:600}
+.chips .us{border:2px dashed var(--ink);padding:12px 22px;color:var(--ink)}.chips .us b{font-family:var(--display);font-weight:800;font-size:20px}
+@media (max-width:820px){.costgrid{grid-template-columns:1fr}.mk{grid-template-columns:1fr;gap:10px}.mk h3{margin-top:10px}}
+
+.scenetabs{margin-top:34px}
+.pills{position:relative;display:inline-flex;background:#E4DFD4;border-radius:999px;padding:4px;margin-bottom:18px}
+.pills button{position:relative;z-index:1;border:0;background:transparent;font:inherit;font-weight:600;font-size:15px;padding:9px 20px;border-radius:999px;cursor:pointer;color:var(--ink-soft);transition:color .3s}
+.pills button.on{color:var(--paper)}
+.pills .slide{position:absolute;top:4px;bottom:4px;left:4px;width:0;background:var(--ink);border-radius:999px;transition:left .45s cubic-bezier(.2,.7,.2,1),width .45s cubic-bezier(.2,.7,.2,1)}
+.tabimg{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.tabimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .6s ease,transform .9s ease}
+.tabimg img.on{opacity:1;transform:none}
+.tabcap{font-size:15.5px;color:var(--ink-soft);margin:10px 0 0}
+.cmp{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;margin-top:22px}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .top{clip-path:inset(0 0 0 var(--p,50%))}
+.cmp .bar2{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.cmp .knob{position:absolute;top:50%;left:var(--p,50%);width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.2);font-size:15px;letter-spacing:2px}
+.cmp .lab{position:absolute;bottom:14px;background:rgba(255,255,255,.9);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+.bar.grow span{transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar.grow span:nth-child(2){transition-delay:.25s}.bar.grow span:nth-child(3){transition-delay:.5s}
+.bar.grow.in span{transform:none}
+@media (prefers-reduced-motion:reduce){.pills .slide,.tabimg img,.bar.grow span{transition:none}.bar.grow span{transform:none}}
+.xl b{pointer-events:auto;cursor:pointer}
+.xl a{pointer-events:auto;color:inherit;text-decoration:underline;text-underline-offset:2px}
+.xl a:hover{color:var(--ink)}
+</style>
+  <link rel="stylesheet" href="css/sitebar.css">
+</head>
+<body>
+
+
+<header class="hero" id="top"><div class="wrap land">
+  <div class="l">
+    <h1 class="big"><span class="ring">Care<svg viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="100" cy="45" rx="96" ry="38" transform="rotate(-3 100 45)"/><path d="M40,82 Q100,90 168,80"/></svg></span><br>that outlives<span class="arr" aria-hidden="true">&rarr;</span><br>the carer</h1>
+    <p class="soonline">Yet to launch</p>
+    <p class="price">$279 <small>target price</small></p>
+    <p class="afford">Aiming to be the most affordable robot of its kind.</p>
+    <p class="desc">Tomo: The Successor is a small home robot that keeps how a parent cares, in their own voice, and guides whoever steps in next.</p>
+    <div class="row left"><button class="btn" type="button" data-xv>Exploded view</button></div>
+  </div>
+  <div class="stage">
+    <div class="arch"></div>
+    <svg class="swirl" viewBox="0 0 400 620" aria-hidden="true"><path d="M70,330 C-10,250 150,170 250,230 C340,285 330,130 300,120 C275,112 268,150 300,150"/><circle cx="92" cy="268" r="12"/><circle cx="330" cy="420" r="16"/><circle cx="318" cy="196" r="5"/></svg>
+    <div class="bot"><span class="halo"></span><img src="assets/robot.png" alt="Tomo: The Successor: an egg-shaped robot in matte silicone on its textured dock"><i class="glow gl1"></i><i class="glow gl2"></i></div>
+    <svg class="lead" viewBox="0 0 400 620" aria-hidden="true"><defs><marker id="lead-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2B2B29" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><path d="M96,498 C62,560 4,566 -22,530 C-42,498 -12,476 2,498 C14,524 -30,542 -68,522" marker-end="url(#lead-a)"/></svg>
+    <div class="tag t1"><i style="background:#2B2B29"></i><span><b>Camera</b> with a cover</span></div>
+    <div class="tag t2"><i style="background:#EE9A2F"></i><span><b>Projector</b> shows the next step</span></div>
+    <div class="tag t3"><i class="o"></i><span><b>Dock</b>, plus two more in the box</span></div>
+  </div>
+  <div class="r">
+    <details name="info" open><summary>Description</summary><p>Record a routine once. The robot plays it back step by step, with a picture on the wall and the parent's voice.</p></details>
+    <details name="info"><summary>Materials</summary><p>Matte silicone over a tough shell. Each dock has its own fidget texture: dots, ribs or waves.</p></details>
+    <details name="info"><summary>Size</summary><p>180 mm tall and 140 mm wide. 194 mm tall on its dock.</p></details>
+    <details name="info"><summary>In the kit</summary><p>One robot on its dock, two extra docks for other rooms, and a charging lead.</p></details>
+  </div>
+</div></header>
+
+<section id="film" class="filmsec"><div class="wrap">
+  <p class="eyebrow">The film</p>
+  <h2>See it at home.</h2>
+  <video controls playsinline preload="metadata" poster="assets/poster.jpg" src="assets/product-film-v2.mp4"></video>
+</div></section>
+
+<section id="product"><div class="wrap">
+  <p class="eyebrow">The product</p>
+  <h2>One robot on its dock. Two more docks in the box.</h2>
+  <p class="lede">The robot sits on one dock. Two extra docks come with it for other rooms. Each dock tells the robot which room it is in, so it plays the right routine.</p>
+  <div class="grid g3">
+    <div class="card"><div class="dot">1</div><h3>Records the parent</h3><p>Press record and talk through the routine. The robot keeps it step by step, in the parent's own voice.</p></div>
+    <div class="card"><div class="dot">2</div><h3>Projects the next step</h3><p>The orange eye is a projector. It puts one picture at a time on the wall, with dots showing progress.</p></div>
+    <div class="card"><div class="dot">3</div><h3>Sees the step is done</h3><p>The black eye is a camera. It checks a step is finished before moving on, and has a cover for private moments.</p></div>
+    <div class="card"><div class="dot">4</div><h3>Speaks and plays</h3><p>A speaker plays the recorded voice and the person's own playlist.</p></div>
+    <div class="card"><div class="dot">5</div><h3>Knows the room</h3><p>It comes on one dock, with two more for other rooms such as the restroom and kitchen. Docking switches the routine.</p></div>
+    <div class="card"><div class="dot">6</div><h3>Good to touch</h3><p>Each of the three docks has its own fidget texture in soft silicone: raised dots, ribs, or waves.</p></div>
+  </div>
+  <div class="scenetabs">
+    <div class="pills" id="pills" role="tablist" aria-label="Scenes"><span class="slide"></span><button class="on" type="button" role="tab" data-i="0">Bedroom</button><button type="button" role="tab" data-i="1">Restroom</button><button type="button" role="tab" data-i="2">Night</button></div>
+    <div class="tabimg" id="tabimg"><img class="on" src="assets/scene-bedroom.jpg" alt="Cartoon of Alex in his bedroom holding up a shirt while the robot projects a shirt icon on the wall"><img src="assets/scene-restroom.jpg" alt="Cartoon of Alex brushing his teeth in the restroom while the robot projects a toothbrush icon on the wall"><img src="assets/scene-night.jpg" alt="Cartoon of Alex asleep in a dark bedroom while the robot glows warm on the bedside table"></div>
+    <p class="tabcap" id="tabcap">Bedroom: mum sets it down, and Alex follows the projected step.</p>
+  </div>
+  <h3 style="margin-top:54px">Day guide, night lamp</h3>
+  <p class="lede" style="font-size:17px;margin-top:8px">Drag the handle to see the same room by day and by night.</p>
+  <div class="cmp" id="cmp"><img src="assets/scene-night.jpg" alt="Night: the robot glows as a lamp while Alex sleeps"><img class="top" src="assets/scene-day.jpg" alt="Day: the robot projects a step on the wall"><span class="bar2"></span><span class="knob" aria-hidden="true">&lsaquo;&rsaquo;</span><span class="lab" style="left:14px">Night lamp</span><span class="lab" style="right:14px">Day guide</span></div>
+</div></section>
+
+<section id="people"><div class="wrap">
+  <p class="eyebrow">Who it is for</p>
+  <h2>One family, four users.</h2>
+  <div class="grid g2">
+    <div class="card who"><div class="dot">L</div><div><h3>The parent <small>Linda, 61</small></h3><p>Holds every detail of the routine in her head. She records it once, and gets time back.</p></div></div>
+    <div class="card who"><div class="dot">A</div><div><h3>The autistic adult <small>Alex, 21</small></h3><p>Has left school services. He follows familiar steps in a familiar voice, and can tap for "again" or "next".</p></div></div>
+    <div class="card who"><div class="dot">S</div><div><h3>The sibling <small>Sam, 28</small></h3><p>Wants to help but has never done the routine. The robot shows him how mum does it.</p></div></div>
+    <div class="card who"><div class="dot">J</div><div><h3>The support worker <small>Jordan</small></h3><p>Meets Alex in supported living. Learns in days what took the family years.</p></div></div>
+  </div>
+</div></section>
+
+<section id="details"><div class="wrap">
+  <p class="eyebrow">Product details</p>
+  <h2>Parts, materials and size.</h2>
+  <div class="split">
+    <div class="drawing">
+      <svg viewBox="-300 -372 600 452" role="img" aria-label="Front view technical drawing of the robot on its dock with dimensions in millimetres" fill="none" stroke="#3d3833" stroke-linecap="round" stroke-linejoin="round" font-family="Figtree, Arial, sans-serif">
+        <path stroke-width="1.4" d="M0,-306 C70,-306 119,-196 119,-116 C119,-56 105,0 70,0 L-70,0 C-105,0 -119,-56 -119,-116 C-119,-196 -70,-306 0,-306Z"/>
+        <g stroke-width="1.4"><rect x="-127.5" y="0" width="255" height="23.8" rx="5"/></g>
+        <g stroke-width="1"><rect x="-25" y="-296" width="50" height="14" rx="7"/><rect x="-72" y="-231" width="144" height="36" rx="18"/><circle cx="-34" cy="-213" r="11"/><circle cx="-34" cy="-213" r="5" fill="#3d3833"/><circle cx="34" cy="-213" r="11"/><circle cx="34" cy="-213" r="5"/>
+          <path d="M-18,-160H18M-18,-154H18M-18,-148H18M-18,-142H18"/><path d="M-118,-104Q0,-98 118,-104"/><path d="M-100,-21Q0,-16 100,-21"/></g>
+        <g stroke-width=".7" id="tex"></g>
+        <path stroke-width=".5" stroke-dasharray="14 3 2 3" d="M0,-326V48"/>
+        <g stroke-width=".55" fill="#3d3833" font-size="14">
+          <path d="M12,-306H182M124,0H182M176,-306V0M172,-302l8,-8M172,4l8,-8"/><text x="184" y="-148" stroke="none">180</text>
+          <path d="M186,-306H242M132,23.8H242M236,-306V23.8M232,-302l8,-8M232,27.8l8,-8"/><text x="244" y="-136" stroke="none">194</text>
+          <path d="M-127.5,30V64M127.5,30V64M-127.5,58H127.5M-131.5,62l8,-8M123.5,62l8,-8"/><text x="0" y="53" text-anchor="middle" stroke="none">Ø150</text>
+          <path d="M-134,0H-166M-134,23.8H-166M-160,-10V34"/><text x="-168" y="17" text-anchor="end" stroke="none">14</text>
+          <path d="M-119,-116V-340M119,-116V-340M-119,-334H119M-123,-330l8,-8M115,-330l8,-8"/><text x="0" y="-342" text-anchor="middle" stroke="none">Ø140</text>
+          <path stroke-dasharray="2 3" d="M-45,-213H-200M45,-213H150"/><text x="-204" y="-209" text-anchor="end" stroke="none">Camera</text><text x="154" y="-209" stroke="none">Projector</text>
+          <path stroke-dasharray="2 3" d="M-20,-151H-200M-25,-289H-200"/><text x="-204" y="-147" text-anchor="end" stroke="none">Speaker</text><text x="-204" y="-285" text-anchor="end" stroke="none">Handle</text>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <h3>Front view, millimetres</h3>
+      <ul class="clean">
+        <li><strong>Body:</strong> 180 tall, 140 wide, egg-shaped so it has no sharp edge.</li>
+        <li><strong>Dock:</strong> a disc 150 wide and 14 thick. Two more come in the box.</li>
+        <li><strong>Height on the dock:</strong> 194.</li>
+        <li><strong>Face band:</strong> camera on the left, projector on the right.</li>
+        <li><strong>Light rings:</strong> purple at the waist, green at the base.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tablewrap"><table>
+    <tr><th>Part</th><th>Proposed material</th><th>Why</th></tr>
+    <tr><td>Body skin</td><td>Matte silicone over a polycarbonate shell</td><td>Soft to hold, grips without feeling sticky, survives drops</td></tr>
+    <tr><td>Docks</td><td>Silicone with moulded textures over a weighted core</td><td>Textures stay sharp; weight keeps the dock in place</td></tr>
+    <tr><td>Eye windows</td><td>Clear polycarbonate, set flush</td><td>Does not shatter; nothing to catch a finger</td></tr>
+    <tr><td>Camera cover</td><td>Sliding polycarbonate shutter</td><td>A physical cover that anyone can see is closed</td></tr>
+    <tr><td>Light rings</td><td>LEDs behind translucent silicone</td><td>Soft, even glow with no bright points</td></tr>
+    <tr><td>Charge contacts</td><td>Sealed magnetic contacts</td><td>Self-aligning; safe in a damp restroom</td></tr>
+    <tr><td>Shell joins</td><td>Screwed with a gasket</td><td>Does not pop open if dropped or thrown</td></tr>
+  </table></div>
+  <div class="row left" style="margin-top:26px"><button class="btn ghost" type="button" data-xv>Open the exploded view</button></div>
+  <h3 style="margin-top:54px">Material analysis for the body and docks</h3>
+  <p class="lede" style="font-size:17px;margin-top:8px">The outer material has to feel good in the hand, survive being dropped or thrown, let the light rings glow through, and wipe clean.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Material</th><th>Drops and throws</th><th>Texture and grip</th><th>Lets glow through</th><th>Cleaning</th><th>Cost</th><th>Verdict</th></tr>
+    <tr><td>Silicone skin over polycarbonate shell</td><td>High</td><td>High: soft, textures moulded in</td><td>Yes, translucent grade</td><td>Wipes clean; picks up lint</td><td>Higher: two materials</td><td><span class="chip fix">Chosen</span></td></tr>
+    <tr><td>TPU skin over polycarbonate shell</td><td>High</td><td>Medium to high: firmer</td><td>Partly</td><td>Wipes clean</td><td>Higher: two materials</td><td><span class="chip set">Alternative</span></td></tr>
+    <tr><td>Polycarbonate alone</td><td>High</td><td>Low: hard, slippery</td><td>Yes</td><td>Easy</td><td>Medium</td><td><span class="chip ok">Inner shell only</span></td></tr>
+    <tr><td>Polypropylene alone</td><td>Medium to high: flexes</td><td>Low to medium: waxy</td><td>Partly</td><td>Easy</td><td>Lowest</td><td><span class="chip ok">Dock cores</span></td></tr>
+    <tr><td>ABS alone</td><td>Medium: can crack at seams</td><td>Low</td><td>No</td><td>Easy</td><td>Low</td><td><span class="chip ok">Not used</span></td></tr>
+    <tr><td>Ceramic or glass</td><td>Low: shatters</td><td>Medium</td><td>Yes</td><td>Easy</td><td>Medium</td><td><span class="chip ok">Ruled out</span></td></tr>
+    <tr><td>Wood</td><td>Medium: dents, splits</td><td>Medium</td><td>No</td><td>Hard to sanitise</td><td>Medium</td><td><span class="chip ok">Ruled out</span></td></tr>
+  </table></div>
+  <p class="note">Ratings are general material properties, not test results. Exact grades vary by supplier. Sizes and materials are proposals and have not been tested or costed.</p>
+</div></section>
+
+<section id="ergonomics"><div class="wrap">
+  <p class="eyebrow">Ergonomics and body-size check</p>
+  <h2>Does it fit the people who use it?</h2>
+  <p class="lede">We checked the design against small and large adult hands and standing reach. Most of it fits. The handle does not yet.</p>
+  <div class="tablewrap"><table>
+    <tr><th>What we checked</th><th>Small adult</th><th>Large adult</th><th>Our design</th><th>Result</th></tr>
+    <tr><td>Hand width, for the handle opening</td><td>about 70 mm</td><td>about 98 mm</td><td>Slot is 30 mm wide</td><td><span class="chip fix">Fix: widen to about 110 mm</span></td></tr>
+    <tr><td>Finger thickness, for handle clearance</td><td colspan="2">about 20 to 25 mm</td><td>Slot is 8 mm high</td><td><span class="chip fix">Fix: open to about 30 mm</span></td></tr>
+    <tr><td>Comfortable grip thickness</td><td colspan="2">about 30 to 50 mm</td><td>Body is 140 mm wide</td><td><span class="chip fix">Needs a real handle</span></td></tr>
+    <tr><td>Standing elbow height, for tapping the top</td><td>about 950 mm</td><td>about 1190 mm</td><td>Top sits near 1040 mm on an 850 mm surface</td><td><span class="chip ok">Fits</span></td></tr>
+    <tr><td>Hand length, for holding a dock</td><td>about 160 mm</td><td>about 210 mm</td><td>Dock is 150 mm wide, 14 mm thick</td><td><span class="chip ok">Fits two hands</span></td></tr>
+    <tr><td>Texture depth</td><td colspan="2">Felt, not sharp</td><td>1.0 to 1.4 mm</td><td><span class="chip ok">Fits</span></td></tr>
+    <tr><td>One-hand carry weight</td><td colspan="2">Lighter is safer for older parents</td><td>Not yet set</td><td><span class="chip set">Set a target near 1 kg</span></td></tr>
+    <tr><td>Placing it on the dock</td><td colspan="2">Less fine control with age</td><td>Placed by eye</td><td><span class="chip set">Add a self-centring dish</span></td></tr>
+  </table></div>
+  <p class="note">Body sizes are approximate adult values (a small woman to a large man) recalled from general ergonomics guidance. Check them against a published dataset before quoting them.</p>
+</div></section>
+
+<section id="assurance"><div class="wrap">
+  <p class="eyebrow">Assurance</p>
+  <h2>Private, safe, and honest about limits.</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Privacy you can see</h3><p>The camera has a physical cover. Cover closed means nothing is recorded, and anyone in the room can tell.</p></div>
+    <div class="card"><h3>A person stays when needed</h3><p>An amber light means someone must stay for this routine. The parent sets that when recording; the robot never decides it alone.</p></div>
+    <div class="card"><h3>Calm by design</h3><p>No flashing light, no sudden sound, slow and predictable behaviour, and one step shown at a time.</p></div>
+    <div class="card"><h3>Safe to handle</h3><p>Soft silicone, rounded form, no loose small parts, and a shell that is screwed shut.</p></div>
+    <div class="card"><h3>Voice stays home</h3><p>The plan is to store recordings on the device, not online, so the parent's voice does not leave the house.</p></div>
+    <div class="card"><h3>What it is not</h3><p>It is not a medical device and not a replacement for a carer. It carries know-how to the next person.</p></div>
+  </div>
+  <h3 style="margin-top:54px">Privacy in the restroom</h3>
+  <div class="grid g3">
+    <div class="card"><h3>Cover closed by default</h3><p>On the restroom dock the camera cover stays shut unless a carer opens it.</p></div>
+    <div class="card"><h3>Records only on request</h3><p>The microphone records when the parent presses record, and at no other time.</p></div>
+    <div class="card"><h3>Nothing leaves the room</h3><p>Voice clips and routines are stored on the robot. There is no account and no cloud.</p></div>
+  </div>
+  <p class="note">These are design commitments for a concept. None has been tested with families yet. A proposed first test is repeated drops from 1.5 m onto tile.</p>
+</div></section>
+
+<section id="repair"><div class="wrap">
+  <p class="eyebrow">Repair and end of life</p>
+  <h2>Made to be opened, fixed and kept.</h2>
+  <div class="grid g3">
+    <div class="card"><h3>Screws, not glue</h3><p>The shell opens with a screwdriver, so a part can be replaced without breaking the robot.</p></div>
+    <div class="card"><h3>Battery you can swap</h3><p>The battery is a plug-in pack, replaced when it wears out.</p></div>
+    <div class="card"><h3>Replaceable skin and docks</h3><p>The silicone sleeve and each dock can be washed, or bought again one at a time.</p></div>
+    <div class="card"><h3>Keeps working without us</h3><p>Nothing depends on a server, so the robot does not stop if the company does.</p></div>
+    <div class="card"><h3>Few materials</h3><p>Silicone, polycarbonate, steel and one circuit board, which come apart for recycling.</p></div>
+    <div class="card"><h3>Passed on</h3><p>It can be wiped and handed to another family when it is no longer needed.</p></div>
+  </div>
+  <p class="note">These are design intentions. None is tested yet, and recycling depends on local facilities.</p>
+</div></section>
+
+<section id="robot"><div class="wrap">
+  <p class="eyebrow">How it works</p>
+  <h2>What makes it a robot.</h2>
+  <p class="lede">It senses the room and the person, decides what comes next, and acts in the room. A phone or a speaker does only one of those.</p>
+  <div class="flow">
+    <div class="card"><h3>Senses</h3><ul class="clean"><li>Camera: is the step done?</li><li>Microphone: the parent's recording</li><li>Dock: which room is this?</li><li>Tap on top: again, or next</li></ul></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="card"><h3>Decides</h3><ul class="clean"><li>Which routine fits this room</li><li>Which step comes next</li><li>When to repeat or wait</li></ul></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="card"><h3>Acts</h3><ul class="clean"><li>Projects the next step</li><li>Speaks in the parent's voice</li><li>Shows green or amber light</li></ul></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><h3>Built from standard parts</h3><p>Small projector module, camera, speaker, microphone, LED rings, battery, a single-board computer, and a tag reader for the docks. All are available off the shelf.</p></div>
+    <div class="card"><h3>Robotic platform for the demo</h3><p>For a working demonstration we plan to build the behaviours on LeLamp, an open-source robot lamp with a camera and a moving arm. The egg stays the product form.</p></div>
+  </div>
+  <p class="note">The hardest open question is how reliably a camera can tell that a care step is finished. That needs testing before any claim is made.</p>
+  <div class="row left" style="margin-top:26px"><a class="btn" href="build.html">How we plan to build it</a></div>
+</div></section>
+
+<section id="market"><div class="wrap">
+  <p class="eyebrow">Getting it to families</p>
+  <h2>Who we start with, and how we sell.</h2>
+  <div class="grid g3">
+    <div class="card"><h3>First customers</h3><p>Parents aged 55 to 70 whose autistic adult child has left school services and lives at home.</p></div>
+    <div class="card"><h3>Who pays</h3><p>The family first. A second route is disability support funding, which still needs to be confirmed.</p></div>
+    <div class="card"><h3>Where they find it</h3><p>Autism family organisations, adult day programmes, and supported-living providers.</p></div>
+  </div>
+  <ol class="steps">
+    <li><strong>Pilot with families.</strong> Lend units to a small group and measure one thing: can a stand-in finish a routine without phoning the parent?</li>
+    <li><strong>Partner with one organisation.</strong> Let a trusted autism family organisation introduce it to its members.</li>
+    <li><strong>Sell the kit directly.</strong> Robot on its dock with two extra docks; further docks sold separately for more rooms.</li>
+    <li><strong>Reach support providers.</strong> Offer it to supported-living teams so the know-how moves with the person.</li>
+  </ol>
+  <p class="launch">Yet to launch. Target price $279, aiming to be the most affordable robot of its kind.</p>
+</div></section>
+
+<section id="cost"><div class="wrap">
+  <p class="eyebrow">Cost and price</p>
+  <h2>What it costs, and what families pay</h2>
+  <div class="costgrid">
+    <div>
+      <h3 class="h3big">About $95 to make</h3>
+      <p class="small">Per Starter Kit (one robot on its dock plus two extra room docks), at a first run of 1,000 to 2,500 units, from mature off-the-shelf parts.</p>
+      <div class="bar grow" role="img" aria-label="Cost split: electronics and optics 58 dollars, power, shell and docks 24 dollars, assembly, testing and freight 13 dollars"><span style="flex:58;background:var(--ink)"></span><span style="flex:24;background:#8E8C86"></span><span style="flex:13;background:#CFCBC2"></span></div>
+      <dl class="cost">
+        <div class="head"><dt><i style="background:var(--ink)"></i>Electronics and optics</dt><dd>$58</dd></div>
+        <div><dt>Projector</dt><dd>$22</dd></div>
+        <div><dt>Privacy shutter and its motor</dt><dd>$12</dd></div>
+        <div><dt>Microphone, speaker and light rings</dt><dd>$10</dd></div>
+        <div><dt>Processor and local storage</dt><dd>$8</dd></div>
+        <div><dt>Camera module</dt><dd>$6</dd></div>
+        <div class="head"><dt><i style="background:#8E8C86"></i>Power, shell and docks</dt><dd>$24</dd></div>
+        <div><dt>Shell, handle, weight plate and three docks</dt><dd>$14</dd></div>
+        <div><dt>Battery and charging</dt><dd>$10</dd></div>
+        <div class="head"><dt><i style="background:#CFCBC2"></i>Assembly, testing and freight</dt><dd>$13</dd></div>
+        <div class="total"><dt>Total</dt><dd>~$95</dd></div>
+      </dl>
+      <p class="small">One-time: about $15,000 for moulds and safety certification. Prototype: about $400. Running costs: $0, because nothing lives in the cloud.</p>
+    </div>
+    <div class="paybox">
+      <h3 class="h3big">$279, paid once</h3>
+      <dl class="pay">
+        <div><dt>$279</dt><dd>Starter Kit: one robot on its dock plus two extra room docks</dd></div>
+        <div><dt>$25</dt><dd>Each extra room dock</dd></div>
+        <div><dt>$0</dt><dd>A month. No subscription</dd></div>
+        <div><dt>$229</dt><dd>Per unit for supported-living and respite agencies</dd></div>
+      </dl>
+      <p>Private respite care costs $25 to $40 an hour. Tomo: The Successor costs about the same as <strong>7 to 11 hours</strong> of it, and keeps helping every day after.</p>
+      <p class="small">Under $300 with no subscription, so families can pay for it through Medicaid assistive-technology waivers, ABLE accounts, or self-directed funding such as Ontario's Passport program.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="position"><div class="wrap">
+  <p class="eyebrow">The market</p>
+  <h2>Where it sits in the market</h2>
+  <p class="lede" style="max-width:820px">Robots under $500 are built for entertainment. Robots built for care cost $600 to over $20,000, or come with a yearly subscription. There is nothing in between.</p>
+  <div class="mk">
+    <h3>Consumer robots</h3>
+    <div class="chips"><span><b>Eilik</b>$129</span><span><b>EMO</b>$279</span><span><b>Vector 2.0</b>$399</span><span><b>Moflin</b>$429</span><span><b>LOONA</b>$500</span><span><b>Aibo</b>$2,899</span></div>
+    <h3>Care robots</h3>
+    <div class="chips"><span class="us"><b>Tomo: The Successor</b>$279, no subscription</span><span><b>ElliQ</b>$250 a year</span><span><b>Jennie</b>$599</span><span><b>Moxie</b>$799 + subscription</span><span><b>NAO</b>$19,990 to $23,990</span><span><b>NEO</b>$20,000</span></div>
+  </div>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <h2>Care that outlives the carer.</h2>
+  <p class="lede" style="margin:18px auto 26px">Tomo: The Successor captures how a parent cares, in their own voice, and guides whoever steps in next.</p>
+  <div class="row"><a class="btn" href="build.html">Next: our build plan</a></div>
+</div></section>
+
+<footer><div class="wrap">Hold my Timbits Again. Tomo: The Successor is a design concept; features, sizes and the target price are proposals.</div></footer>
+
+<div class="xv" id="xv" hidden role="dialog" aria-modal="true" aria-label="Exploded view of Tomo: The Successor">
+  <div class="xv-title" id="xvTitle">Inside Tomo: The Successor</div>
+  <button class="xv-close" type="button" aria-label="Close exploded view">&times;</button>
+  <div class="xv-stage"><canvas></canvas><div class="xv-labels"></div></div>
+  <div class="xv-bar"><span id="xvToggle">Click the product to put it together</span><span aria-hidden="true">&middot;</span><span id="xvHint2">Drag to turn it 360&deg;</span><span aria-hidden="true">&middot;</span><span>Tap a part name to zoom in. Parts are modelled on real components; underlined names link to the source.</span></div>
+</div>
+
+<script>
+(function(){var g=document.getElementById('tex'),s='';for(var i=0;i<21;i++){var x=-120+i*12;s+='<circle cx="'+x+'" cy="11.9" r="2.2"/>';}g.innerHTML=s;})();
+</script>
+
+<script>
+(function(){
+var xv=document.getElementById('xv'),cv=xv.querySelector('canvas'),lab=xv.querySelector('.xv-labels'),tog=document.getElementById('xvToggle');
+var focus=-1,fzm=0,fy=0,mode='parts',texG,rake,texL=[],mx=0.3,my=0.3,built=false,open=false,target=1,prog=0,yaw=-0.5,pit=0.2,drag=null,auto=true,idle,R,scene,cam,parts=[],armed=true,last=0;
+function load(cb){if(window.THREE)return cb();var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';s.onload=cb;document.head.appendChild(s);}
+function build(){var T=THREE;
+ function bez(p,t){var u=1-t;return[u*u*u*p[0][0]+3*u*u*t*p[1][0]+3*u*t*t*p[2][0]+t*t*t*p[3][0],u*u*u*p[0][1]+3*u*u*t*p[1][1]+3*u*t*t*p[2][1]+t*t*t*p[3][1]];}
+ var B1=[[0,60],[70,60],[119,170],[119,250]],B2=[[119,250],[119,310],[105,366],[70,366]],prof=[],i,q;
+ for(i=0;i<=60;i++){q=bez(B2,1-i/60);prof.push([q[0]/17,(366-q[1])/17]);}
+ for(i=1;i<=100;i++){q=bez(B1,1-i/100);prof.push([q[0]/17,(366-q[1])/17]);}
+ function rAt(y){for(var i=0;i<prof.length-1;i++){if(prof[i][1]<=y&&y<=prof[i+1][1]){var d=prof[i+1][1]-prof[i][1],f=d?(y-prof[i][1])/d:0;return prof[i][0]+f*(prof[i+1][0]-prof[i][0]);}}return 0;}
+ function slope(y){return(rAt(y+0.02)-rAt(y-0.02))/0.04;}
+ R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(2,window.devicePixelRatio||1));R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=0.95;
+ scene=new T.Scene();cam=new T.PerspectiveCamera(26,1,5,2000);
+ R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMappingExposure=0.82;
+ (function(){var es=new T.Scene(),bm=function(c,v){var mt=new T.MeshBasicMaterial({color:c,side:T.DoubleSide});mt.color.multiplyScalar(v);return mt;};
+  es.add(new T.Mesh(new T.BoxGeometry(60,40,60),bm(0xbdb9b2,0.32)));var a=new T.Mesh(new T.BoxGeometry(26,0.5,22),bm(0xffffff,2.4));a.position.set(4,19,6);es.add(a);
+  var b=new T.Mesh(new T.BoxGeometry(0.5,22,26),bm(0xfff1dc,1.7));b.position.set(-29,4,6);es.add(b);var c=new T.Mesh(new T.BoxGeometry(0.5,16,18),bm(0xdfe9ff,1.1));c.position.set(29,2,-4);es.add(c);
+  var d=new T.Mesh(new T.BoxGeometry(30,14,0.5),bm(0xffffff,0.9));d.position.set(0,6,29);es.add(d);var pm=new T.PMREMGenerator(R);scene.environment=pm.fromScene(es,0.035).texture;pm.dispose();})();
+ scene.add(new T.HemisphereLight(0xffffff,0xb8b0a4,0.16));var k=new T.DirectionalLight(0xfff3e2,0.7);k.position.set(28,84,46);k.castShadow=true;k.shadow.mapSize.set(2048,2048);k.shadow.bias=-0.0005;k.shadow.normalBias=0.05;k.shadow.radius=5;
+ k.shadow.camera.left=-16;k.shadow.camera.right=16;k.shadow.camera.top=42;k.shadow.camera.bottom=-36;k.shadow.camera.near=10;k.shadow.camera.far=240;k.target.position.set(0,4,0);scene.add(k);scene.add(k.target);var f2=new T.DirectionalLight(0xe6eeff,0.22);f2.position.set(-50,20,30);scene.add(f2);
+ var sil=new T.MeshPhysicalMaterial({color:0xdcd5c7,roughness:0.72,clearcoat:0.1,clearcoatRoughness:0.7,side:T.DoubleSide}),inner=new T.MeshPhysicalMaterial({color:0xcfc8ba,roughness:0.34,clearcoat:0.5,clearcoatRoughness:0.25,side:T.DoubleSide});
+ var pcb=new T.MeshStandardMaterial({color:0x2f6b4f,roughness:0.55}),blk=new T.MeshStandardMaterial({color:0x26262a,roughness:0.5}),gold=new T.MeshStandardMaterial({color:0xc9a25a,roughness:0.35,metalness:0.8}),steel=new T.MeshStandardMaterial({color:0xa4aab0,roughness:0.32,metalness:0.9});
+ function add(g,dy,ly,r,name,mat){g.userData={dy:dy,ly:ly,r:r};scene.add(g);var el=document.createElement('div'),ix=parts.length;el.className='xl';el.innerHTML='<b title="Zoom in on this part">'+name+'</b><span>'+mat+'</span>';el.querySelector('b').addEventListener('click',function(){focus=focus==ix?-1:ix;setHint();});lab.appendChild(el);parts.push({g:g,el:el});return g;}
+ function m(geo,mat,x,y,z,par){var o=new T.Mesh(geo,mat);o.position.set(x||0,y||0,z||0);var sh=!mat.transparent&&!mat.isMeshBasicMaterial;o.castShadow=sh;o.receiveShadow=sh;par.add(o);return o;}
+ var rs=7;function rnd(){rs=(rs*16807)%2147483647;return rs/2147483647;}
+ function std(o){return new T.MeshStandardMaterial(o);}
+ function ctex(w,h,draw){var c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);var t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t;}
+ function pcbTex(base,trace,silk){return ctex(512,512,function(x){x.fillStyle=base;x.fillRect(0,0,512,512);x.strokeStyle=trace;x.lineCap='round';x.lineJoin='round';
+  for(var i=0;i<70;i++){x.lineWidth=2+rnd()*3;var px=rnd()*512,py=rnd()*512;x.beginPath();x.moveTo(px,py);for(var q=0;q<4;q++){var dd=Math.floor(rnd()*8)*Math.PI/4,Lg=20+rnd()*90;px+=Math.cos(dd)*Lg;py+=Math.sin(dd)*Lg;x.lineTo(px,py);}x.stroke();x.fillStyle='#c9a25a';x.beginPath();x.arc(px,py,4,0,7);x.fill();x.fillStyle=base;x.beginPath();x.arc(px,py,1.6,0,7);x.fill();}
+  x.strokeStyle=silk;x.fillStyle=silk;x.lineWidth=1.5;x.font='11px monospace';for(i=0;i<26;i++){var sx=rnd()*480,sy=14+rnd()*470;x.strokeRect(sx,sy,14+rnd()*18,8+rnd()*8);x.fillText(['R','C','U','D','L'][i%5]+(i+1),sx,sy-3);}});}
+ var pcbG=std({map:pcbTex('#1f5a3f','#2c7a55','#e9efe6'),roughness:0.5}),pcbK=std({map:pcbTex('#17181b','#2a2c31','#d9d9d4'),roughness:0.5}),pcbB=std({map:pcbTex('#173a78','#2552a3','#e6ebf5'),roughness:0.5});
+ var ic=std({color:0x1b1b1e,roughness:0.42}),tin=std({color:0xd5d8dc,roughness:0.26,metalness:1}),alu=std({color:0xc4c8cc,roughness:0.36,metalness:1}),rubber=std({color:0x141416,roughness:0.92}),white=std({color:0xf1efe9,roughness:0.55}),tan=std({color:0xb8925e,roughness:0.5}),hous=std({color:0x18181a,roughness:0.5,metalness:0.6});
+ function box(w,h,d,mat,x,y,z,par){return m(new T.BoxGeometry(w,h,d),mat,x,y,z,par);}
+ function cyl(r,h,mat,x,y,z,par,seg){return m(new T.CylinderGeometry(r,r,h,seg||32),mat,x,y,z,par);}
+ function wire(pts,col,r,par){var cu=new T.CatmullRomCurve3(pts.map(function(p){return new T.Vector3(p[0],p[1],p[2]);}));return m(new T.TubeGeometry(cu,24,r||0.07,8),std({color:col,roughness:0.6}),0,0,0,par);}
+ function chip(w,d,x,y,z,par){box(w,0.1,d,ic,x,y,z,par);box(w+0.12,0.03,d*0.8,tin,x,y-0.035,z,par);}
+ function passives(n,x0,z0,w,d,y,par){for(var i=0;i<n;i++)box(0.16,0.08,0.09,i%3?tan:ic,x0+rnd()*w,y,z0+rnd()*d,par);}
+ function pins(n,x,y,z,dx,dz,par){for(var i=0;i<n;i++)box(0.07,0.5,0.07,gold,x+dx*i,y,z+dz*i,par);}
+ function ledRing(y,col,par){var r=rAt(y)-0.42;m(new T.CylinderGeometry(r,r,0.5,96,1,true),std({color:0xf3f1ea,roughness:0.6,side:T.DoubleSide}),0,y,0,par);var em=std({color:0xffffff,emissive:col,emissiveIntensity:1.7,roughness:0.3});
+  for(var i=0;i<30;i++){var a=2*Math.PI*i/30,e1=box(0.32,0.32,0.1,white,(r+0.04)*Math.sin(a),y,(r+0.04)*Math.cos(a),par);e1.rotation.y=a;var e2=box(0.2,0.2,0.13,em,(r+0.05)*Math.sin(a),y,(r+0.05)*Math.cos(a),par);e2.rotation.y=a;e2.castShadow=false;}}
+ function L(t,u){return '<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>';}
+ function shell(y0,y1,closeBottom){var g=new T.Group(),po=[],pi=[],n=60;if(closeBottom){po.push(new T.Vector2(0.001,y0));pi.push(new T.Vector2(0.001,y0+0.3));}
+  for(var i=0;i<=n;i++){var y=y0+(y1-y0)*i/n,r=Math.max(0.001,rAt(y));po.push(new T.Vector2(r,y));var ri=r-0.3;if(ri>0.05&&y>y0+(closeBottom?0.3:0)&&y<17.6)pi.push(new T.Vector2(ri,y));}
+  m(new T.LatheGeometry(po,120),sil,0,0,0,g);m(new T.LatheGeometry(pi,120),inner,0,0,0,g);return g;}
+ var up=shell(6.1,18,false);var rim=m(new T.RingGeometry(rAt(6.1)-0.3,rAt(6.1),120),new T.MeshStandardMaterial({color:0xf2eee6,roughness:0.8,side:T.DoubleSide}),0,6.1,0,up);rim.rotation.x=Math.PI/2;
+ function surf(a,y,off){var r=rAt(y),s=slope(y),L=Math.hypot(1,s),n=new T.Vector3(Math.sin(a)/L,-s/L,Math.cos(a)/L);return{p:new T.Vector3(r*Math.sin(a),y,r*Math.cos(a)).addScaledVector(n,off||0),n:n};}
+ function atex(w,h,draw){var c=document.createElement('canvas');c.width=w;c.height=h;var x=c.getContext('2d');x.fillStyle='#000';x.fillRect(0,0,w,h);x.fillStyle='#fff';draw(x,w,h);return new T.CanvasTexture(c);}
+ function patch(a0,y0,hw,hh,mat,par){var nx=60,ny=12,pos=[],uv=[],idx=[],nor=[],r0=rAt(y0),i,j;for(j=0;j<=ny;j++)for(i=0;i<=nx;i++){var s=surf(a0+(-hw+2*hw*i/nx)/r0,y0-hh+2*hh*j/ny,0.03);pos.push(s.p.x,s.p.y,s.p.z);nor.push(s.n.x,s.n.y,s.n.z);uv.push(i/nx,j/ny);}
+  for(j=0;j<ny;j++)for(i=0;i<nx;i++){var a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;idx.push(a,b,d,a,d,c);}var ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(pos,3));ge.setAttribute('normal',new T.Float32BufferAttribute(nor,3));ge.setAttribute('uv',new T.Float32BufferAttribute(uv,2));ge.setIndex(idx);m(ge,mat,0,0,0,par);}
+ function stad(x,w,h){var mg=6,r=h/2-mg;x.beginPath();x.moveTo(mg+r,mg);x.lineTo(w-mg-r,mg);x.arc(w-mg-r,h/2,r,-Math.PI/2,Math.PI/2);x.lineTo(mg+r,h-mg);x.arc(mg+r,h/2,r,Math.PI/2,Math.PI*1.5);x.fill();}
+ patch(0,12.55,4.4,1.15,new T.MeshStandardMaterial({color:0xe0a070,roughness:0.75,alphaMap:atex(1024,256,stad),transparent:true,depthWrite:false,side:T.DoubleSide}),up);
+ patch(0,17.0,1.6,0.5,new T.MeshStandardMaterial({color:0x3d3833,roughness:1,alphaMap:atex(512,160,stad),transparent:true,depthWrite:false,side:T.DoubleSide}),up);
+ patch(0,9.0,1.1,0.7,new T.MeshStandardMaterial({color:0x5b554d,roughness:1,alphaMap:atex(256,160,function(x,w){for(var k=0;k<4;k++){x.fillRect(20,14+k*38,w-40,16);}}),transparent:true,depthWrite:false,side:T.DoubleSide}),up);
+ [[-2,new T.MeshPhysicalMaterial({color:0x121214,roughness:0.12,clearcoat:1})],[2,new T.MeshStandardMaterial({color:0xe8780a,emissive:0xff6a00,emissiveIntensity:0.5,roughness:0.35})]].forEach(function(e){var s=surf(e[0]/rAt(12.55),12.55,0.02),o=new T.Group();o.position.copy(s.p);o.lookAt(s.p.clone().add(s.n));var d=m(new T.SphereGeometry(0.62,32,20),e[1],0,0,0,o);d.scale.set(1,1,0.28);up.add(o);});
+ add(up,15,7.5,6.2,'Upper shell','Silicone skin over polycarbonate');
+ var sm=new T.Group();box(7.8,2.5,0.12,std({color:0x202024,roughness:0.6}),0,12.5,2.86,sm);
+ var cg=new T.Group();box(2.5,0.12,2.4,pcbK,0,0,0,cg);box(1.3,0.5,1.3,ic,0,0.31,0,cg);cyl(0.55,0.8,std({color:0x101012,roughness:0.35,metalness:0.4}),0,0.9,0,cg,40);
+ var kr=m(new T.TorusGeometry(0.55,0.05,10,40),std({color:0x2a2a2e,roughness:0.3,metalness:0.8}),0,1.08,0,cg);kr.rotation.x=Math.PI/2;cyl(0.37,0.04,new T.MeshPhysicalMaterial({color:0x0b1626,roughness:0.05,clearcoat:1,metalness:0.3}),0,1.31,0,cg,40);cyl(0.2,0.045,new T.MeshPhysicalMaterial({color:0x2a1a55,roughness:0.08,clearcoat:1,metalness:0.5}),0,1.312,0,cg,32);
+ passives(6,-1.0,-1.05,2.0,0.3,0.1,cg);box(1.3,0.2,0.34,std({color:0xe8e2d2,roughness:0.6}),0,0.16,1.0,cg);box(1.3,0.1,0.12,ic,0,0.2,1.12,cg);box(1.0,0.03,2.3,std({color:0xc8862a,roughness:0.32,metalness:0.2}),0,0,2.3,cg);box(1.0,0.05,0.4,std({color:0x2f5fb8,roughness:0.5}),0,0.01,3.3,cg);
+ cg.rotation.x=Math.PI/2;cg.position.set(-2,12.5,3.0);sm.add(cg);
+ var pg=new T.Group();box(3.4,0.14,2.6,pcbG,0,0,0,pg);box(2.0,1.5,1.7,hous,0.3,0.82,0,pg);box(1.6,0.05,1.3,std({color:0x101012,roughness:0.4,metalness:0.6}),0.3,1.59,0,pg);cyl(0.52,0.3,ic,0.3,1.72,0,pg,40);
+ var pr1=m(new T.TorusGeometry(0.52,0.05,10,40),tin,0.3,1.86,0,pg);pr1.rotation.x=Math.PI/2;cyl(0.4,0.05,std({color:0xf0921a,emissive:0xff7a00,emissiveIntensity:0.55,roughness:0.15}),0.3,1.88,0,pg,40);
+ box(0.5,0.7,0.8,alu,-0.98,0.45,0.3,pg);box(1.9,0.15,1.7,alu,0.3,-0.15,0,pg);for(var q1=0;q1<8;q1++)box(0.07,0.6,1.7,alu,-0.55+q1*0.243,-0.52,0,pg);
+ [[-1.5,-1.1],[1.5,-1.1],[-1.5,1.1],[1.5,1.1]].forEach(function(p){cyl(0.1,0.06,tin,p[0],0.1,p[1],pg,16);});chip(0.6,0.6,-1.15,0.12,-0.75,pg);passives(7,-1.6,0.7,1.1,0.5,0.1,pg);box(0.9,0.2,0.3,std({color:0xe8e2d2,roughness:0.6}),-1.0,0.16,-1.1,pg);
+ pg.rotation.x=Math.PI/2;pg.position.set(1.6,12.5,3.0);sm.add(pg);
+ var sv=new T.Group(),blu=new T.MeshPhysicalMaterial({color:0x2a66cf,roughness:0.28,clearcoat:0.6,clearcoatRoughness:0.2});box(2.3,1.2,1.6,blu,0,0,0,sv);box(3.2,1.2,0.22,blu,0,0,0.45,sv);var hp=cyl(0.58,0.4,blu,-0.55,0,0.95,sv,32);hp.rotation.x=Math.PI/2;
+ [-1.38,1.38].forEach(function(xx){var hh=cyl(0.11,0.24,ic,xx,0,0.45,sv,16);hh.rotation.x=Math.PI/2;});box(1.5,0.02,0.9,std({color:0xe9e6dc,roughness:0.6}),0.2,0.61,-0.1,sv);
+ var sh1=cyl(0.23,0.36,white,-0.55,0,1.32,sv,24);sh1.rotation.x=Math.PI/2;var hn=new T.Group();hn.position.set(-0.55,0,1.55);box(0.34,1.75,0.1,white,0,-0.78,0,hn);var hd=cyl(0.28,0.12,white,0,0,0,hn,24);hd.rotation.x=Math.PI/2;var cvd=cyl(0.66,0.06,rubber,0,-1.75,0.02,hn,40);cvd.rotation.x=Math.PI/2;hn.rotation.z=0.72;sv.add(hn);
+ wire([[1.15,-0.2,-0.5],[1.7,-0.3,-0.9],[2.3,-0.9,-1.2],[3.0,-1.6,-1.2]],0x7a4a21,0.06,sv);wire([[1.15,0,-0.5],[1.75,-0.1,-0.95],[2.4,-0.75,-1.3],[3.1,-1.5,-1.35]],0xc0392b,0.06,sv);wire([[1.15,0.2,-0.5],[1.8,0.1,-1.0],[2.5,-0.6,-1.4],[3.2,-1.4,-1.5]],0xe08a1c,0.06,sv);
+ sv.position.set(-1.5,14.25,2.9);sm.add(sv);
+ add(sm,3.2,12.9,4.3,'Camera, projector and cover motor',L('SC3336 camera','https://waveshare.com/luckfox-pico.htm')+' &middot; '+L('DLP2000 projector','https://www.ti.com/tool/DLPDLCR2000EVM')+' &middot; '+L('SG92R servo','https://www.adafruit.com/products/169'));
+ var sp=new T.Group(),dr=new T.Group(),v2=function(a){return a.map(function(p){return new T.Vector2(p[0],p[1]);});};
+ m(new T.LatheGeometry(v2([[0.62,-0.02],[0.95,0.05],[1.78,0.78],[2.0,0.8],[2.0,0.92],[1.74,0.92]]),64),std({color:0x1c1c1f,roughness:0.45,metalness:0.7,side:T.DoubleSide}),0,0,0,dr);
+ m(new T.LatheGeometry(v2([[0.5,0.4],[1.42,0.86]]),64),std({color:0x2b2b2e,roughness:0.95,side:T.DoubleSide}),0,0,0,dr);var su=m(new T.TorusGeometry(1.58,0.16,14,64),rubber,0,0.9,0,dr);su.rotation.x=Math.PI/2;
+ var dc=m(new T.SphereGeometry(0.52,32,20),std({color:0x1a1a1c,roughness:0.32}),0,0.42,0,dr);dc.scale.set(1,0.4,1);cyl(1.15,0.55,std({color:0x36363a,roughness:0.6}),0,-0.32,0,dr,48);var zn=std({color:0xcbc3a4,roughness:0.3,metalness:1});cyl(1.2,0.1,zn,0,-0.02,0,dr,48);cyl(1.2,0.1,zn,0,-0.63,0,dr,48);cyl(0.85,0.012,std({color:0xdedad0,roughness:0.6}),0,-0.69,0,dr,40);
+ box(0.5,0.06,0.28,gold,1.78,0.3,0,dr);dr.rotation.x=Math.PI/2;dr.position.set(0,8.8,2.5);sp.add(dr);
+ var ab=new T.Group();box(1.9,0.12,1.8,pcbB,0,0,0,ab);chip(0.32,0.32,-0.2,0.11,0.15,ab);box(0.76,0.62,0.7,std({color:0x2463c9,roughness:0.4}),0.45,0.37,-0.5,ab);[0.26,0.64].forEach(function(xx){cyl(0.13,0.04,tin,xx,0.7,-0.5,ab,16);});pins(7,-0.76,0.25,0.75,0.254,0,ab);passives(5,-0.8,-0.7,0.9,0.5,0.1,ab);
+ ab.position.set(3.0,7.6,0.5);ab.rotation.y=0.3;sp.add(ab);wire([[1.78,8.5,2.2],[2.4,8.0,1.4],[3.0,7.95,0.6],[3.3,7.95,0.1]],0xc0392b,0.06,sp);wire([[1.78,8.7,2.2],[2.5,8.2,1.5],[3.2,8.0,0.7],[3.6,7.95,0.2]],0x1b1b1e,0.06,sp);
+ add(sp,2.4,8.8,3.9,'Speaker and amplifier','40 mm driver &middot; '+L('MAX98357A amplifier','https://www.adafruit.com/products/3006'));
+ var pr=new T.Group();ledRing(6.1,0x9a7bff,pr);add(pr,1.2,6.1,6.6,'Purple light ring','LED strip behind translucent silicone');
+ var mb=new T.Group();cyl(4.4,0.16,pcbG,0,5,0,mb,72);
+ var lf=new T.Group();box(2.8,0.12,2.1,pcbK,0,0,0,lf);box(0.95,0.1,0.95,ic,-0.3,0.11,0,lf);box(0.5,0.006,0.5,std({color:0x2e2e33,roughness:0.28}),-0.3,0.163,0,lf);box(0.9,0.32,0.74,tin,1.15,0.22,0,lf);box(0.03,0.2,0.6,ic,1.6,0.22,0,lf);
+ box(0.6,0.08,0.5,ic,0.6,0.1,-0.6,lf);box(0.3,0.14,1.2,std({color:0xe8e2d2,roughness:0.6}),-1.18,0.13,0,lf);box(0.12,0.1,1.2,ic,-1.31,0.14,0,lf);box(0.3,0.14,0.3,tin,0.55,0.13,0.72,lf);cyl(0.07,0.06,ic,0.55,0.21,0.72,lf,12);
+ var lg=box(0.09,0.05,0.13,std({color:0x66ff88,emissive:0x22ff66,emissiveIntensity:1.4}),0.15,0.09,0.86,lf);lg.castShadow=false;passives(10,-1.0,-0.9,1.9,1.7,0.1,lf);for(var q2=0;q2<11;q2++){box(0.14,0.13,0.1,gold,-1.27+0.254*q2,0,1.03,lf);box(0.14,0.13,0.1,gold,-1.27+0.254*q2,0,-1.03,lf);}
+ box(2.6,0.22,0.12,ic,0,-0.17,0.98,lf);box(2.6,0.22,0.12,ic,0,-0.17,-0.98,lf);lf.position.set(-1.3,5.42,0.5);lf.rotation.y=0.15;mb.add(lf);
+ var mc=new T.Group();box(1.3,0.1,1.6,pcbB,0,0,0,mc);box(0.38,0.1,0.28,tin,0,0.1,0.3,mc);cyl(0.04,0.11,ic,0.08,0.1,0.3,mc,12);pins(6,-0.63,0.2,-0.66,0.254,0,mc);passives(3,-0.4,-0.2,0.8,0.3,0.09,mc);mc.position.set(2.4,5.16,-1.5);mc.rotation.y=-0.4;mb.add(mc);
+ box(0.8,0.5,0.55,white,0.9,5.33,2.9,mb);cyl(0.28,0.6,alu,2.6,5.4,1.4,mb,24);cyl(0.27,0.02,ic,2.6,5.71,1.4,mb,24);box(0.55,0.3,0.55,std({color:0x4a4a4f,roughness:0.7}),1.3,5.25,-2.6,mb);chip(0.5,0.4,-0.4,5.14,-2.6,mb);chip(0.4,0.4,-2.9,5.14,-1.4,mb);
+ for(var q3=0;q3<16;q3++){var pa=rnd()*6.28,prr=1.2+rnd()*2.6;box(0.16,0.08,0.09,q3%3?tan:ic,prr*Math.sin(pa),5.12,prr*Math.cos(pa),mb);}
+ [0.5,2.6,4.7].forEach(function(aa){cyl(0.3,0.165,gold,3.9*Math.sin(aa),5,3.9*Math.cos(aa),mb,24);cyl(0.2,0.1,tin,3.9*Math.sin(aa),5.12,3.9*Math.cos(aa),mb,16);});
+ add(mb,0.2,5.1,4.5,'Main board',L('Luckfox Pico Mini','https://waveshare.com/luckfox-pico-min.htm?sku=25721')+' on a carrier board &middot; '+L('SPH0645 microphone','https://www.adafruit.com/products/3421'));
+ var bt=new T.Group(),nz=ctex(128,128,function(x){var dd=x.createImageData(128,128);for(var i=0;i<dd.data.length;i+=4){var v=110+Math.random()*36;dd.data[i]=dd.data[i+1]=dd.data[i+2]=v;dd.data[i+3]=255;}x.putImageData(dd,0,0);});
+ var foil=std({color:0xcfd3d8,roughness:0.36,metalness:0.9,bumpMap:nz,bumpScale:0.012});box(6.0,0.72,5.0,foil,0,2.9,0,bt);box(6.3,0.05,5.0,foil,0,2.9,0,bt);
+ var lt=ctex(512,400,function(x){x.fillStyle='#e6e8eb';x.fillRect(0,0,512,400);x.fillStyle='#1c1c1e';x.font='bold 46px Helvetica';x.fillText('3.7V  2500mAh',40,90);x.font='30px Helvetica';x.fillText('Li-Polymer   9.25Wh',40,140);x.font='bold 54px Helvetica';x.fillText('+',40,330);x.fillText('−',110,330);x.font='16px Helvetica';for(var i=0;i<5;i++)x.fillRect(40,180+i*22,300+((i*53)%120),5);});
+ box(4.2,0.012,3.4,std({map:lt,roughness:0.62}),-0.5,3.266,0,bt);box(0.9,0.78,5.06,std({color:0xd8962a,roughness:0.22,metalness:0.1,transparent:true,opacity:0.9}),2.6,2.9,0,bt);
+ wire([[3.0,2.9,0.3],[3.7,3.0,0.5],[4.2,3.5,0.75],[4.5,3.7,0.85]],0xc0392b,0.08,bt);wire([[3.0,2.9,-0.1],[3.8,3.0,0.2],[4.3,3.45,0.55],[4.6,3.7,0.7]],0x1b1b1e,0.08,bt);box(0.75,0.45,0.5,white,4.75,3.72,0.8,bt);
+ add(bt,-1.6,2.9,3.6,'Battery',L('3.7 V 2500 mAh lithium polymer pack','https://www.adafruit.com/products/328'));
+ var gr=new T.Group();ledRing(1.2,0x35c184,gr);add(gr,-2.6,1.2,5.6,'Green light ring','LED strip behind translucent silicone');
+ var wp=new T.Group(),br=ctex(4,256,function(x){for(var i=0;i<256;i++){var v=120+Math.floor(Math.random()*90);x.fillStyle='rgb('+v+','+v+','+v+')';x.fillRect(0,i,4,1);}});br.wrapS=br.wrapT=T.RepeatWrapping;br.encoding=T.LinearEncoding;
+ m(new T.LatheGeometry(v2([[0.5,0.6],[3.55,0.6],[3.7,0.72],[3.7,1.02],[3.55,1.14],[0.5,1.14],[0.5,0.6]]),96),std({color:0xa2a8ae,metalness:1,roughness:0.5,roughnessMap:br,side:T.DoubleSide}),0,0,0,wp);
+ [0.4,2.5,4.6].forEach(function(aa){cyl(0.24,0.02,ic,2.6*Math.sin(aa),1.145,2.6*Math.cos(aa),wp,20);cyl(0.34,0.012,std({color:0x7d8388,metalness:1,roughness:0.3}),2.6*Math.sin(aa),1.142,2.6*Math.cos(aa),wp,20);});
+ add(wp,-4.2,0.9,3.9,'Weight plate','Steel, keeps it from tipping');
+ var nf=new T.Group(),nt=ctex(512,512,function(x){x.fillStyle='#173a78';x.fillRect(0,0,512,512);x.strokeStyle='#c9a25a';x.lineWidth=7;for(var i=0;i<5;i++){x.beginPath();x.arc(256,256,232-i*15,0,7);x.stroke();}x.fillStyle='#e6ebf5';x.font='12px monospace';for(i=0;i<10;i++)x.fillText('C'+(i+1),150+((i*37)%200),200+((i*53)%130));});
+ cyl(3.3,0.1,std({map:nt,roughness:0.5}),0,0.38,0,nf,64);chip(0.6,0.6,0,0.48,0,nf);box(0.5,0.14,0.2,tin,0.9,0.5,0.4,nf);passives(8,-1.2,-1.0,2.2,2.0,0.47,nf);pins(4,-0.4,0.6,1.5,0.254,0,nf);
+ add(nf,-6.4,0.4,3.5,'Dock tag reader',L('PN532 NFC reader','https://www.adafruit.com/products/364')+' with a ring antenna');
+ var lo=shell(0,6.1,true);var rim2=m(new T.RingGeometry(rAt(6.1)-0.3,rAt(6.1),120),new T.MeshStandardMaterial({color:0xf2eee6,roughness:0.8,side:T.DoubleSide}),0,6.1,0,lo);rim2.rotation.x=Math.PI/2;
+ var gk=m(new T.TorusGeometry(rAt(6.1)-0.15,0.06,10,120),rubber,0,6.12,0,lo);gk.rotation.x=Math.PI/2;
+ [0.785,2.356,3.927,5.498].forEach(function(aa){cyl(0.3,2.0,inner,5.6*Math.sin(aa),5.1,5.6*Math.cos(aa),lo,20);cyl(0.14,0.04,gold,5.6*Math.sin(aa),6.11,5.6*Math.cos(aa),lo,16);cyl(0.3,1.4,inner,5.6*Math.sin(aa),6.8,5.6*Math.cos(aa),up,20);});
+ add(lo,-13.4,3,7.1,'Lower shell','Silicone skin over polycarbonate');
+ var DH=1.4,DR=7.5,fn=[function(th,v){return 0.11*Math.pow(0.5+0.5*Math.sin(th*12+v*Math.PI*3),3);},function(th,v){return 0.10*Math.pow(0.5+0.5*Math.cos(th*56),2);},function(th,v){return 0.14*Math.pow(Math.max(0,Math.cos(th*30)),8)*Math.pow(Math.abs(Math.sin(v*Math.PI*2)),6);}],cols=[0xa5816b,0x7f917e,0x77746f],nm=['waves','ribs','dots'];
+ for(var kk=2;kk>=2;kk--){var TS=480,YS=14,pos=[],idx=[],j;for(j=0;j<=YS;j++){var y=DH*j/YS,e=Math.min(y,DH-y),bev=e<0.22?Math.pow(0.22-e,2)/0.22:0,fd=Math.min(1,e/0.3);for(i=0;i<=TS;i++){var th=2*Math.PI*i/TS,rr=DR-bev+fn[kk](th,y/DH)*fd;pos.push(rr*Math.sin(th),y,rr*Math.cos(th));}}
+  for(j=0;j<YS;j++)for(i=0;i<TS;i++){var a=j*(TS+1)+i,b=a+1,c=a+TS+1,d=c+1;idx.push(a,b,d,a,d,c);}var ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(pos,3));ge.setIndex(idx);ge.computeVertexNormals();
+  var dm=new T.MeshPhysicalMaterial({color:cols[kk],roughness:0.85,side:T.DoubleSide}),dg=new T.Group(),y0=-(3-kk)*DH;m(ge,dm,0,y0,0,dg);var cp=m(new T.CircleGeometry(DR-0.2,80),dm,0,y0+DH,0,dg);cp.rotation.x=-Math.PI/2;[-0.6,0.6].forEach(function(sx){var g2=m(new T.CircleGeometry(0.18,16),gold,sx,y0+DH+0.01,0,dg);g2.rotation.x=-Math.PI/2;});
+  add(dg,-15.6-(2-kk)*3.2,y0+0.7,7.7,'Dock','Textured silicone, weighted core. Two more in the box');}
+ texG=new T.Group();var tn=[['Waves','Lines to trace with a fingertip'],['Ribs','Ridges to roll a thumb across'],['Raised dots','A patch to press and rub']];
+ for(var k2=0;k2<3;k2++){var TS2=720,YS2=18,p2=[],i2=[],a2,b2;for(b2=0;b2<=YS2;b2++){var yy=DH*b2/YS2,ee=Math.min(yy,DH-yy),bv=ee<0.22?Math.pow(0.22-ee,2)/0.22:0,fd2=Math.min(1,ee/0.3);for(a2=0;a2<=TS2;a2++){var t2=2*Math.PI*a2/TS2,r2=DR-bv+1.5*fn[k2](t2,yy/DH)*fd2;p2.push(r2*Math.sin(t2),yy,r2*Math.cos(t2));}}
+  for(b2=0;b2<YS2;b2++)for(a2=0;a2<TS2;a2++){var q0=b2*(TS2+1)+a2,q1=q0+1,q2=q0+TS2+1,q3=q2+1;i2.push(q0,q1,q3,q0,q3,q2);}var g3=new T.BufferGeometry();g3.setAttribute('position',new T.Float32BufferAttribute(p2,3));g3.setIndex(i2);g3.computeVertexNormals();
+  var m3=new T.MeshPhysicalMaterial({color:cols[k2],roughness:0.78,clearcoat:0.08,clearcoatRoughness:0.8,side:T.DoubleSide}),yb=(k2-1)*3.1-0.7;m(g3,m3,0,yb,0,texG);var c3=m(new T.CircleGeometry(DR-0.2,80),m3,0,yb+DH,0,texG);c3.rotation.x=-Math.PI/2;
+  var e3=document.createElement('div');e3.className='xl';e3.innerHTML='<b>'+tn[k2][0]+'</b><span>'+tn[k2][1]+'</span>';e3.style.display='none';lab.appendChild(e3);texL.push({el:e3,y:yb+0.7});}
+ texG.visible=false;scene.add(texG);rake=new T.DirectionalLight(0xfff0dc,0);scene.add(rake);
+ built=true;}
+function size(){var w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+function tick(t){if(!open)return;requestAnimationFrame(tick);var dt=Math.min(0.5,(t-last)/1000||0);last=t;
+ if(mode=='tex'){if(auto&&!drag)yaw+=dt*0.25;var w2=cv.clientWidth,h2=cv.clientHeight,nar=w2<700,xo2=nar?0:3.2,d2=nar?58:40;cam.position.set(xo2,7+pit*10,d2);cam.lookAt(xo2,0,0);cam.updateMatrixWorld(true);texG.rotation.y=yaw;rake.intensity=1.15;rake.position.set((mx-0.5)*70,8+(0.5-my)*46,26);
+  texL.forEach(function(o){var v=new THREE.Vector3(DRX+0.7,o.y,0).project(cam);o.el.style.left=Math.min(w2-(nar?110:240),(v.x+1)/2*w2)+'px';o.el.style.top=(1-v.y)/2*h2+'px';o.el.style.opacity=1;});R.render(scene,cam);return;}
+ rake.intensity=0;prog+=(target-prog)*(1-Math.exp(-3.2*dt));if(auto&&!drag)yaw+=dt*0.22;
+ var narrow=cv.clientWidth<700,dist=72+(narrow?136:84)*prog,ly=7.5-4.2*prog,el=pit;var xo=narrow?0:10*prog;fzm+=((focus>=0?1:0)-fzm)*(1-Math.exp(-4*dt));if(focus>=0)fy=parts[focus].g.userData.dy*prog+parts[focus].g.userData.ly;dist+=(30-dist)*fzm;ly+=(fy-ly)*fzm;xo+=((narrow?0:4)-xo)*fzm;
+ cam.position.set(Math.sin(0)*dist+xo,ly+dist*Math.sin(el),dist*Math.cos(el));cam.lookAt(xo,ly,0);cam.updateMatrixWorld(true);
+ var w=cv.clientWidth,h=cv.clientHeight,right=new THREE.Vector3(1,0,0);
+ parts.forEach(function(p){var g=p.g;g.position.y=g.userData.dy*prog;g.rotation.y=yaw;var v=new THREE.Vector3(0,g.position.y+g.userData.ly,0).addScaledVector(right,g.userData.r+0.6).project(cam);p.el.style.left=Math.min(w-(narrow?120:330),(v.x+1)/2*w)+'px';p.ty=(1-v.y)/2*h;p.el.style.opacity=(prog>0.75&&(fzm<0.4||parts[focus]===p))?1:0;});
+ var so=parts.slice().sort(function(a,b){return a.ty-b.ty;}),gap=narrow?24:36;for(var i2=0;i2<so.length;i2++){if(i2&&so[i2].ty-so[i2-1].ty<gap)so[i2].ty=so[i2-1].ty+gap;so[i2].el.style.top=so[i2].ty+'px';}
+ R.render(scene,cam);}
+var DRX=7.5;
+function show(md){if(open)return;mode=md;xv.hidden=false;open=true;document.body.style.overflow='hidden';document.getElementById('xvTitle').textContent=md=='tex'?'Feel the textures':'Inside Tomo: The Successor';
+ load(function(){if(!built)build();size();prog=0;target=1;auto=true;pit=0.2;focus=-1;fzm=0;parts.forEach(function(p){p.g.visible=md=='parts';p.el.style.display=md=='parts'?'':'none';});texG.visible=md=='tex';texL.forEach(function(o){o.el.style.display=md=='tex'?'':'none';});
+  if(md=='tex'){tog.textContent='Move the cursor to brush light across the surface';document.getElementById('xvHint2').textContent='Drag to turn';}else{setHint();document.getElementById('xvHint2').innerHTML='Drag to turn it 360&deg;';}last=performance.now();requestAnimationFrame(tick);});xv.querySelector('.xv-close').focus();}
+function hide(){open=false;xv.hidden=true;document.body.style.overflow='';armed=false;}
+document.querySelectorAll('[data-xv]').forEach(function(b){b.addEventListener('click',function(){show('parts');});});document.querySelectorAll('[data-tex]').forEach(function(b){b.addEventListener('click',function(){show('tex');});});
+xv.querySelector('.xv-close').addEventListener('click',hide);xv.addEventListener('click',function(e){if(e.target===xv)hide();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&open)hide();});
+function setHint(){tog.textContent=focus>=0?'Click the product to zoom back out':(target>0.5?'Click the product to put it together':'Click the product to take it apart');}
+function hit(e){var r=cv.getBoundingClientRect(),v=new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height*2-1)),rc=new THREE.Raycaster();rc.setFromCamera(v,cam);return rc.intersectObjects(scene.children,true).length>0;}
+cv.addEventListener('pointerdown',function(e){if(!built)return;drag={x:e.clientX,y:e.clientY,yaw:yaw,pit:pit,moved:false};auto=false;clearTimeout(idle);cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing';});
+cv.addEventListener('pointermove',function(e){if(!built)return;var rc2=cv.getBoundingClientRect();mx=(e.clientX-rc2.left)/rc2.width;my=(e.clientY-rc2.top)/rc2.height;if(!drag){cv.style.cursor=(mode=='parts'&&hit(e))?'pointer':'grab';return;}var dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>5)drag.moved=true;if(drag.moved){yaw=drag.yaw+dx*0.012;pit=Math.max(-0.25,Math.min(1.0,drag.pit+dy*0.006));}});
+cv.addEventListener('pointerup',function(e){if(!drag)return;if(mode=='parts'&&!drag.moved&&focus>=0){focus=-1;setHint();}else if(mode=='parts'&&!drag.moved&&hit(e)){target=target>0.5?0:1;setHint();}drag=null;cv.style.cursor='grab';idle=setTimeout(function(){auto=true;},2500);});
+cv.addEventListener('pointercancel',function(){drag=null;});
+window.addEventListener('resize',function(){if(open&&built)size();});
+})();
+</script>
+
+<script>
+(function(){
+var pills=document.getElementById('pills'),sl=pills.querySelector('.slide'),imgs=document.querySelectorAll('#tabimg img'),cap=document.getElementById('tabcap');
+var caps=['Bedroom: mum sets it down, and Alex follows the projected step.','Restroom: his brother sets it down, and Alex brushes his teeth.','Night: while Alex sleeps, the rings glow warm like a lamp.'];
+function sel(b){[].forEach.call(pills.querySelectorAll('button'),function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});sl.style.left=b.offsetLeft+'px';sl.style.width=b.offsetWidth+'px';[].forEach.call(imgs,function(im,i){im.classList.toggle('on',i==b.dataset.i);});cap.textContent=caps[b.dataset.i];}
+[].forEach.call(pills.querySelectorAll('button'),function(b){b.addEventListener('click',function(){sel(b);});});
+function init(){sel(pills.querySelector('button.on'));}init();window.addEventListener('load',init);window.addEventListener('resize',init);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(init);
+var c=document.getElementById('cmp'),drag=false;function mv(e){var r=c.getBoundingClientRect();c.style.setProperty('--p',Math.max(4,Math.min(96,(e.clientX-r.left)/r.width*100))+'%');}
+c.addEventListener('pointerdown',function(e){drag=true;c.setPointerCapture(e.pointerId);mv(e);});c.addEventListener('pointermove',function(e){if(drag)mv(e);});c.addEventListener('pointerup',function(){drag=false;});c.addEventListener('pointercancel',function(){drag=false;});
+var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches,cost=document.getElementById('cost');
+if(cost&&'IntersectionObserver' in window){var nums=cost.querySelectorAll('.pay dt');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.disconnect();cost.querySelector('.bar').classList.add('in');if(still)return;
+  [].forEach.call(nums,function(n){var to=parseInt(n.textContent.replace(/[^0-9]/g,''),10),t0=performance.now();(function step(t){var u=Math.min(1,(t-t0)/1400),k=1-Math.pow(1-u,3);n.textContent='$'+Math.round(to*k);if(u<1)requestAnimationFrame(step);})(t0);});});},{threshold:0.3});io.observe(cost);}
+else if(cost){cost.querySelector('.bar').classList.add('in');}
+})();
+</script>
+<script src="js/sitebar.js"></script>
+</body>
+</html>

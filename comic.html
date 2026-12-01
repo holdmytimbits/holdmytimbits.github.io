@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What we designed: Tomo: The Successor, a story | Hold my Timbits</title>
+  <meta name="description" content="A short illustrated story about Alex, his mum Linda, and Tomo, the robot that carries her care to whoever steps in next.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,500&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/comic.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 72%22 fill=%22none%22 stroke=%22%232B2B29%22 stroke-width=%224%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M32 6C46 6 52 26 52 40C52 52 43 58 32 58C21 58 12 52 12 40C12 26 18 6 32 6Z%22 fill=%22%23F1EBE0%22/%3E%3Crect x=%2221%22 y=%2222%22 width=%2222%22 height=%229%22 rx=%224.5%22/%3E%3Cpath d=%22M13.5 44Q32 49 50.5 44%22/%3E%3Cpath d=%22M10 63Q32 70 54 63%22/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/sitebar.css">
+</head>
+<body>
+
+  <header class="comic-head">
+    <h1><span class="grey">What we</span> <span>designed.</span></h1>
+    <p class="comic-sub">Meet Tomo, told through one family.</p>
+  </header>
+
+  <section class="watch" aria-labelledby="watch-title">
+    <h2 id="watch-title" class="sr-only">Watch the story</h2>
+    <video class="story-video" controls preload="metadata" playsinline poster="video/tomo-story-poster.jpg">
+      <source src="video/tomo-story.mp4" type="video/mp4">
+      Your browser can’t play this video. Read the story below instead.
+    </video>
+    <p class="watch-note">Watch it with sound in two and a half minutes, or read it below at your own pace.</p>
+  </section>
+
+  <section class="reel-wrap" aria-labelledby="reel-title">
+    <div class="reel-head">
+      <h2 id="reel-title">Read the story</h2>
+      <div class="reel-controls">
+        <span class="reel-count" id="reel-count" aria-live="polite"></span>
+        <button type="button" class="reel-btn" id="reel-prev" aria-label="Previous picture">‹</button>
+        <button type="button" class="reel-btn" id="reel-next" aria-label="Next picture">›</button>
+      </div>
+    </div>
+    <ol class="reel" id="reel" tabindex="0" aria-label="The story, one picture at a time. Scroll sideways."></ol>
+  </section>
+
+  <section class="ending">
+    <p class="ending-line">Care that outlives the carer.</p>
+    <p class="ending-sub">Tomo: The Successor captures how a parent cares, in their own voice, and guides whoever steps in next.</p>
+    <a class="start" href="product.html">Deep dive into Tomo: The Successor</a>
+  </section>
+
+  <footer class="site-footer">
+    <p>Tomo: The Successor, by Hold my Timbits: an entry to the Stanford Center on Longevity Design Challenge, 2026–27. Illustrations made with AI image generation from the team’s character and product descriptions.</p>
+  </footer>
+
+  <script src="js/comic-data.js"></script>
+  <script src="js/comic.js"></script>
+  <script src="js/sitebar.js"></script>
+</body>
+</html>

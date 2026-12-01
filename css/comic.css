@@ -1,0 +1,104 @@
+/* What we designed: a vertical webtoon */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+html, body { overflow-x: hidden; }
+
+.comic-head { padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 3vw, 2.75rem) 0; text-align: center; }
+.comic-head h1 { font-family: var(--display); font-weight: 800; letter-spacing: -0.03em; line-height: .9; margin: 0; font-size: clamp(3rem, 8vw, 7.5rem); }
+.comic-head h1 span { display: block; }
+.comic-head .grey { color: var(--grey); }
+.comic-sub { font-family: var(--display); font-weight: 500; color: var(--teal); font-size: clamp(1.2rem, 2.2vw, 1.8rem); margin: 1rem 0 0; }
+
+/* cast */
+.cast { padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 3vw, 2.75rem) 0; }
+.cast-figure { margin: 0 auto; max-width: 1280px; }
+.cast-figure img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.cast-labels { position: relative; height: 7.5rem; }
+.cast-label { position: absolute; left: var(--x); top: .8rem; transform: translateX(-50%); width: 15%; text-align: center; font-size: .86rem; line-height: 1.35; color: var(--ink-soft); }
+.cast-label b { display: block; font-family: var(--display); font-weight: 800; font-size: 1.15rem; color: var(--ink); margin-bottom: .2rem; }
+.cast-label.is-lantern b { color: #7A5BD6; }
+@media (max-width: 760px) {
+  .cast-labels { position: static; height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1rem; margin-top: 1rem; }
+  .cast-label { position: static; transform: none; width: auto; text-align: left; }
+}
+
+/* strip */
+.strip { max-width: 900px; margin: 0 auto; padding: 0 clamp(.75rem, 2vw, 1.5rem); }
+.chapter { padding-top: clamp(4rem, 9vw, 7rem); }
+.chapter-title { display: flex; align-items: baseline; gap: .9rem; justify-content: center; font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(2rem, 4.5vw, 3.4rem); line-height: 1; margin: 0 0 clamp(1.5rem, 4vw, 2.5rem); text-align: center; }
+.ch-n { display: inline-grid; place-items: center; width: 1.45em; height: 1.45em; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: .6em; letter-spacing: 0; transform: translateY(-.1em); }
+
+.panel { margin: 0 0 clamp(2.5rem, 6vw, 4rem); }
+.panel.wide { margin-left: calc(-1 * min(9vw, 120px)); margin-right: calc(-1 * min(9vw, 120px)); }
+.panel.square { max-width: 640px; margin-left: auto; margin-right: auto; }
+@media (max-width: 760px) { .panel.wide { margin-left: 0; margin-right: 0; } }
+
+.art { position: relative; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 0 rgba(0,0,0,.04); background: var(--paper-2); }
+.art img { display: block; width: 100%; height: auto; }
+
+/* narration */
+.cap { font-family: var(--display); font-weight: 600; font-size: clamp(1.15rem, 2.1vw, 1.55rem); line-height: 1.35; letter-spacing: -0.01em; margin: .9rem auto; max-width: 34ch; text-align: center; color: var(--ink); }
+.cap.quote { font-family: var(--text); font-style: italic; font-weight: 400; color: var(--ink-soft); }
+
+/* overlays on the art */
+.ov { position: absolute; font-size: clamp(.72rem, 1.6vw, 1rem); line-height: 1.35; }
+.say, .voice, .text { padding: .6em .85em; border-radius: 18px; background: #fffdf8; color: var(--ink); box-shadow: 0 2px 10px rgba(0,0,0,.18); font-weight: 600; }
+.who { display: block; font-size: .78em; font-weight: 700; color: var(--teal); margin-bottom: .15em; }
+.voice { background: #EEE8FF; border: 2px solid #9C86E8; }
+.voice .who { color: #6A4FCC; }
+.text { background: #3B82F6; color: #fff; border-radius: 18px 18px 4px 18px; }
+.text .who { color: rgba(255,255,255,.8); }
+/* bubble tails */
+.say::after, .voice::after { content: ""; position: absolute; bottom: -10px; width: 18px; height: 14px; background: inherit; clip-path: polygon(0 0, 100% 0, 30% 100%); }
+.voice::after { bottom: -12px; }
+.tail-bl::after { left: 18%; }
+.tail-br::after { right: 18%; clip-path: polygon(0 0, 100% 0, 70% 100%); }
+/* what the lantern is doing */
+.feature { display: inline-flex; align-items: center; gap: .45em; padding: .35em .75em .35em .55em; border-radius: 999px; background: rgba(43, 43, 41, .82); color: #fff; font-weight: 600; white-space: nowrap; font-size: clamp(.66rem, 1.35vw, .88rem); }
+.feature::before { content: ""; width: .6em; height: .6em; border-radius: 50%; background: #B9A5FF; box-shadow: 0 0 0 3px rgba(185,165,255,.35); }
+
+/* ending */
+.ending { text-align: center; padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 3vw, 2.75rem) clamp(4rem, 8vw, 6rem); }
+.ending-line { font-family: var(--display); font-weight: 800; letter-spacing: -0.025em; line-height: .95; font-size: clamp(2.6rem, 6.5vw, 5.5rem); margin: 0 auto; max-width: 14ch; color: var(--tomato); }
+.ending-sub { max-width: 46ch; margin: 1.2rem auto 0; color: var(--ink-soft); font-size: 1.1rem; }
+
+.msg-photo { display: block; width: 100%; height: auto; border-radius: 10px; margin: .2em 0 .45em; }
+
+/* the story as a video, above the strip */
+.watch { max-width: 1080px; margin: clamp(1.5rem, 4vw, 2.5rem) auto 0; padding: 0 clamp(1rem, 3vw, 2.75rem); }
+.story-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 18px; background: var(--paper-2); }
+.watch-note { text-align: center; color: var(--ink-soft); margin: .8rem 0 0; }
+.watch-note a { color: var(--teal); font-weight: 600; }
+
+/* the story, sideways: one card per picture with its words underneath */
+.reel-wrap { max-width: 1280px; margin: clamp(2.5rem, 6vw, 4rem) auto 0; padding: 0 clamp(1rem, 3vw, 2.75rem); }
+.reel-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.reel-head h2 { font-family: var(--display); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 0; }
+.reel-controls { display: flex; align-items: center; gap: .5rem; }
+.reel-count { font-size: .95rem; color: var(--ink-soft); margin-right: .4rem; font-variant-numeric: tabular-nums; }
+.reel-btn { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--ink); background: var(--paper); color: var(--ink); font-size: 1.6rem; line-height: 1; cursor: pointer; display: grid; place-items: center; padding-bottom: 3px; }
+.reel-btn:hover { background: var(--ink); color: var(--paper); }
+.reel-btn:focus-visible, .reel:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.reel { list-style: none; margin: 0; padding: 0 0 1rem; display: flex; gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--grey) transparent; }
+.r-card { --h: clamp(220px, 42vh, 380px); flex: 0 0 auto; width: min(calc(var(--h) * var(--r)), 86vw); scroll-snap-align: start; display: grid; grid-template-rows: auto 1fr; }
+.r-art { height: var(--h); border-radius: 16px; overflow: hidden; background: var(--paper-2); }
+.r-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.r-text { padding: .8rem .2rem 0; max-width: 46ch; }
+.r-chapter { margin: 0 0 .35rem; font-size: .85rem; font-weight: 700; color: var(--grey); }
+.r-cap { margin: 0 0 .45rem; font-family: var(--display); font-weight: 600; font-size: 1.08rem; line-height: 1.35; }
+.r-line { margin: 0 0 .45rem; font-size: .97rem; line-height: 1.45; }
+.r-line.r-voice b { color: #7A5BD6; }
+.r-line b { color: var(--teal); font-weight: 700; }
+.r-tags { margin: .3rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.r-tag { font-size: .8rem; font-weight: 600; background: var(--ink); color: var(--paper); border-radius: 999px; padding: .2rem .65rem; }
+.r-end { align-self: start; }
+.r-end-inner { height: var(--h); border-radius: 16px; background: var(--ink); display: grid; place-items: center; padding: 1.5rem; }
+.r-end .ending-line { color: var(--paper); font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 0; text-align: center; }
+.reel-wrap { overflow: hidden; padding-bottom: 4px; } .reel { width: 100%; overscroll-behavior-x: contain; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; } .r-text { min-width: 0; overflow-wrap: anywhere; }
+
+/* lights down while the video plays */
+.lights-shade { position: fixed; inset: 0; z-index: 40; background: #121211; opacity: 0; pointer-events: none; transition: opacity .6s ease; }
+.lights-down .lights-shade { opacity: .94; pointer-events: auto; cursor: pointer; }
+.story-video { position: relative; transition: box-shadow .6s ease; }
+.lights-down .story-video { z-index: 41; box-shadow: 0 30px 90px rgba(0, 0, 0, .55); }
+@media (prefers-reduced-motion: reduce) { .lights-shade, .story-video { transition: none; } }
