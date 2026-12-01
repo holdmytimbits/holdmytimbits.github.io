@@ -26,7 +26,7 @@
       colour: "var(--tomato)"
     },
     {
-      id: "harsha", uni: "Rotman School of Management, University of Toronto", minds: ["Can it be built?", "What will it cost?"], name: "Harsha Varthan, PMP", role: "Project leader",
+      id: "harsha", uni: "Rotman School of Management, University of Toronto", minds: ["Can it be built?", "What will it cost?"], name: "Harsha Varthan", role: "Project leader",
       bio: "Project Leader II at Ontario Power Generation, delivering nuclear projects. Rotman MBA; B.Tech in Mechanical Engineering.",
       from: "India", now: "Toronto, Canada", link: "https://www.linkedin.com/in/harshavarthan-pmp",
       skin: "#8E5A3B", hair: "wavy", glasses: false,
