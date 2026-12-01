@@ -19,7 +19,7 @@
     },
     {
       id: "raaghavi", uni: "Parsons School of Design, The New School", minds: ["Ageing with independence", "Technology people trust"], name: "Raaghavi Sivaneson", role: "Creative strategist and UX researcher",
-      bio: "MS Strategic Design & Management, Parsons. Co-founded the design consultancy Arcspazia; projects with Microsoft and the New York Public Library.",
+      bio: "MS Strategic Design & Management, Parsons. Co-founded the design consultancy Arcspazia; worked with Microsoft on inclusive design and AI; previously designed electric vehicles at Vega Innovations.",
       from: "Sri Lanka", now: "New York, USA", link: "https://www.linkedin.com/in/raaghavi-sivaneson",
       skin: "#A8714E", hair: "long", glasses: true,
       jacket: "#5A3A2A", cord: true, top: "#1E1E1E", legs: "#1E1E1E", shoes: "#111", wide: true,
