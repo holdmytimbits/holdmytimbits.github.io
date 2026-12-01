@@ -41,7 +41,7 @@
       "every-stage": "Needs change from childhood to old age. We asked which moments of change are hardest, and who is left without support when they happen."
     },
     ours: {
-      "every-stage": "At 21 or 22, school services end overnight. Parents take over full-time care just as they approach retirement.",
+      "every-stage": "At 21, school services end overnight. Parents take over full-time care just as they approach retirement.",
       "longer-lives": "An ageing parent and an autistic adult child who will most likely outlive them. Supporting one life without the other fails both.",
       "strengthening": "Parents don’t hand over care because nobody else feels ready. We want to pass on the parent’s confidence, not just their notes.",
       "relationships": "A sibling on Sundays, a grandparent who needs help too, a support worker in a new home. The people change; the care should not.",
@@ -89,10 +89,10 @@
     const phrase = (id, text, red) => `<span class="term${red ? " red" : ""}" data-term="${id}" tabindex="0">${text}</span>`;
     const boxes = T.map(t => `<span class="box" data-term="${t.id}" tabindex="0" aria-describedby="tip-${variant}-${t.id}" style="grid-area:${AREAS[variant][t.id]}">${esc(LABELS[variant][t.id])}<span class="tip" role="tooltip" id="tip-${variant}-${t.id}">${esc(MEANING[variant][t.id])}</span></span>`).join("");
     return `<svg class="wires" aria-hidden="true"></svg>
-      <span class="sticker">${read ? "Stanford’s prompt" : "Our problem statement"}</span>
+      <span class="sticker">${read ? "Stanford’s prompt" : "Our focused problem statement"}</span>
       ${boxes}
       ${read ? "" : `<blockquote class="prompt">
-        <p>When ${phrase("every-stage", "school services end around 21", 1)}, ${phrase("longer-lives", "ageing parents", 1)} of autistic young adults with high support needs become the whole support system. Everything about their child’s care lives in one head, so ${phrase("strengthening", "when the parent can no longer care,", 1)} ${phrase("relationships", "whoever steps in")}, a sibling or a support worker, starts from zero.</p>
+        <p>When ${phrase("every-stage", "school services end at 21", 1)}, ${phrase("longer-lives", "ageing parents", 1)} of autistic young adults with high support needs become the whole support system. Everything about their child’s care lives in one head, so ${phrase("strengthening", "when the parent can no longer care,", 1)} ${phrase("relationships", "whoever steps in")}, a sibling or a support worker, starts from zero.</p>
         <p class="second">These families need help that is ${phrase("robotics", "there in the moment of care")}, ${phrase("simple", "simple")} enough for a tired parent and ${phrase("affordable", "affordable", 1)} on a reduced income.</p>
       </blockquote>`}
       ${read ? `<blockquote class="prompt">

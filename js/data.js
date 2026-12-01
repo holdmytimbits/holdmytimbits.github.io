@@ -43,7 +43,7 @@ window.SUCCESSOR = {
   },
 
   features: {
-    handle: { name: "Carry handle", text: "Goes with the person, not the house. Light enough (under 2 kg) for an older parent to carry one-handed." },
+    handle: { name: "Carry handle", text: "Goes with the person, not the house. Light enough (we are aiming for about 1 kg) for an older parent to carry one-handed." },
     dome: { name: "Tap surface", text: "Tap the top for \"again\" or \"next\". Works without words, so it suits people who communicate by touch." },
     head: { name: "Turning head", text: "The robot's one motor. It turns toward the sink, the bed or the shelf, and toward the right room when a routine is due." },
     eye: { name: "Learning eye with a lid", text: "Records only while the lid is open, so everyone can see when it is learning. There is no always-on camera." },

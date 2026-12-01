@@ -85,7 +85,7 @@ window.TERMS = [
     phrase: "every stage of life",
     keyword: "The cliff at 21",
     stanford: "...help people thrive at every stage of life.",
-    reading: "The hardest stage is a transition. At 21 to 22, school services end overnight: the \"services cliff\". Skills built over years of school can fade within 6 to 12 months, and parents take over full-time care just as they approach retirement.",
+    reading: "The hardest stage is a transition. At 21, school services end overnight: the \"services cliff\". Skills built over years of school can fade within 6 to 12 months, and parents take over full-time care just as they approach retirement.",
     target: "Families in the years around the services cliff, before a crisis forces a plan.",
     lantern: [
       "Families can record the school's routines before services end, so structure continues at home.",

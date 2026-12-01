@@ -5,11 +5,13 @@
     ["prompt.html", "The prompt and our research"],
     ["comic.html", "The story"],
     ["product.html", "The product"],
+    ["business.html", "The business side"],
     ["build.html", "How we will build it"]
   ];
   // sections of the longer pages, listed under that page in the menu
   const SECTIONS = {
-    "product.html": [["#product", "Product"], ["#details", "Details"], ["#ergonomics", "Ergonomics"], ["#robot", "How it works"], ["#market", "Getting it"], ["#cost", "Cost"]],
+    "product.html": [["#product", "Product"], ["#docks", "The three docks"], ["#details", "Details"], ["#ergonomics", "Ergonomics"], ["#robot", "How it works"]],
+    "business.html": [["#cost", "Cost and price"], ["#breakeven", "Unit economics"], ["#position", "The market"], ["#market", "Getting it to families"]],
     "build.html": [["#stages", "Stages"], ["#inside", "Inside"], ["#fabrication", "Fabrication"], ["#software", "Software"], ["#tests", "Tests"]]
   };
   const here = (location.pathname.split("/").pop() || "index.html").toLowerCase();
