@@ -244,7 +244,19 @@ dl{margin:0}
 <section id="film" class="filmsec"><div class="wrap">
   <p class="eyebrow">The film</p>
   <h2>See it at home.</h2>
-  <video controls playsinline preload="metadata" poster="assets/poster.jpg" src="assets/product-film-v2.mp4"></video>
+  <video id="productFilm" controls playsinline preload="metadata" poster="assets/poster.jpg" src="assets/product-film-v3.mp4"></video>
+  <p class="filmhint" style="margin:10px 0 0;font-size:15px;color:var(--ink-soft)">Tip: press the left and right arrow keys to step back or forward 0.1 seconds. Hold a key to keep moving.</p>
+  <script>
+  (function(){var v=document.getElementById('productFilm');if(!v)return;
+   document.addEventListener('keydown',function(e){
+    if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target,tag=t&&t.tagName;if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||(t&&t.isContentEditable))return;
+    var x=document.getElementById('xv');if(x&&!x.hidden)return;
+    var r=v.getBoundingClientRect(),vh=window.innerHeight;if(r.bottom<vh*0.15||r.top>vh*0.85)return;
+    if(!isFinite(v.duration))return;
+    e.preventDefault();v.currentTime=Math.max(0,Math.min(v.duration,v.currentTime+(e.key==='ArrowRight'?0.1:-0.1)));
+   });})();
+  </script>
 </div></section>
 
 <section id="product"><div class="wrap">
@@ -295,37 +307,19 @@ dl{margin:0}
 <section id="details"><div class="wrap">
   <p class="eyebrow">Product details</p>
   <h2>Parts, materials and size.</h2>
-  <div class="split">
-    <div class="drawing">
-      <svg viewBox="-300 -372 600 452" role="img" aria-label="Front view technical drawing of the robot on its dock with dimensions in millimetres" fill="none" stroke="#3d3833" stroke-linecap="round" stroke-linejoin="round" font-family="Figtree, Arial, sans-serif">
-        <path stroke-width="1.4" d="M0,-306 C70,-306 119,-196 119,-116 C119,-56 105,0 70,0 L-70,0 C-105,0 -119,-56 -119,-116 C-119,-196 -70,-306 0,-306Z"/>
-        <g stroke-width="1.4"><rect x="-127.5" y="0" width="255" height="23.8" rx="5"/></g>
-        <g stroke-width="1"><rect x="-25" y="-296" width="50" height="14" rx="7"/><rect x="-72" y="-231" width="144" height="36" rx="18"/><circle cx="-34" cy="-213" r="11"/><circle cx="-34" cy="-213" r="5" fill="#3d3833"/><circle cx="34" cy="-213" r="11"/><circle cx="34" cy="-213" r="5"/>
-          <path d="M-18,-160H18M-18,-154H18M-18,-148H18M-18,-142H18"/><path d="M-118,-104Q0,-98 118,-104"/><path d="M-100,-21Q0,-16 100,-21"/></g>
-        <g stroke-width=".7" id="tex"></g>
-        <path stroke-width=".5" stroke-dasharray="14 3 2 3" d="M0,-326V48"/>
-        <g stroke-width=".55" fill="#3d3833" font-size="14">
-          <path d="M12,-306H182M124,0H182M176,-306V0M172,-302l8,-8M172,4l8,-8"/><text x="184" y="-148" stroke="none">180</text>
-          <path d="M186,-306H242M132,23.8H242M236,-306V23.8M232,-302l8,-8M232,27.8l8,-8"/><text x="244" y="-136" stroke="none">194</text>
-          <path d="M-127.5,30V64M127.5,30V64M-127.5,58H127.5M-131.5,62l8,-8M123.5,62l8,-8"/><text x="0" y="53" text-anchor="middle" stroke="none">Ø150</text>
-          <path d="M-134,0H-166M-134,23.8H-166M-160,-10V34"/><text x="-168" y="17" text-anchor="end" stroke="none">14</text>
-          <path d="M-119,-116V-340M119,-116V-340M-119,-334H119M-123,-330l8,-8M115,-330l8,-8"/><text x="0" y="-342" text-anchor="middle" stroke="none">Ø140</text>
-          <path stroke-dasharray="2 3" d="M-45,-213H-200M45,-213H150"/><text x="-204" y="-209" text-anchor="end" stroke="none">Camera</text><text x="154" y="-209" stroke="none">Projector</text>
-          <path stroke-dasharray="2 3" d="M-20,-151H-200M-25,-289H-200"/><text x="-204" y="-147" text-anchor="end" stroke="none">Speaker</text><text x="-204" y="-285" text-anchor="end" stroke="none">Handle</text>
-        </g>
-      </svg>
-    </div>
-    <div>
-      <h3>Front view, millimetres</h3>
-      <ul class="clean">
-        <li><strong>Body:</strong> 180 tall, 140 wide, egg-shaped so it has no sharp edge.</li>
-        <li><strong>Dock:</strong> a disc 150 wide and 14 thick. Two more come in the box.</li>
-        <li><strong>Height on the dock:</strong> 194.</li>
-        <li><strong>Face band:</strong> a camera with a sliding cover on the left, the projector on the right.</li>
-        <li><strong>Light rings:</strong> purple, green and amber, to show status. Green: this routine can run alone. Amber: a person must stay.</li>
-      </ul>
-    </div>
+  <div class="drawing" style="margin-top:30px;border:0;border-radius:0;padding:0;background:transparent">
+    <a href="assets/technical-drawing.pdf" title="Open the drawing as a PDF"><img src="assets/technical-drawing.svg" alt="Drawing of the robot on its dock with every part named and measured in millimetres: front view, side view, inside view and three-quarter view" style="width:100%;height:auto;display:block" loading="lazy"></a>
   </div>
+  <p style="margin-top:10px"><a href="assets/technical-drawing.pdf">Open the full technical drawing (PDF, A3)</a></p>
+  <h3 style="margin-top:26px">General arrangement, millimetres</h3>
+  <ul class="clean">
+    <li><strong>Body:</strong> 180 tall, 140 wide, egg-shaped so it has no sharp edge.</li>
+    <li><strong>Dock:</strong> a disc 150 wide and 14 thick. Two more come in the box.</li>
+    <li><strong>Height on the dock:</strong> 194.</li>
+    <li><strong>Top:</strong> a tap pad 48 wide, with a 30 by 8 handle slot just below it.</li>
+    <li><strong>Face band:</strong> a camera with a sliding cover on the left, the projector on the right.</li>
+    <li><strong>Light rings:</strong> purple, green and amber, to show status. Green: this routine can run alone. Amber: a person must stay.</li>
+  </ul>
   <div class="tablewrap"><table>
     <tr><th>Part</th><th>Proposed material</th><th>Why</th></tr>
     <tr><td>Body skin</td><td>Matte silicone over a polycarbonate shell</td><td>Soft to hold, grips without feeling sticky, survives drops</td></tr>
@@ -452,7 +446,7 @@ dl{margin:0}
 </div>
 
 <script>
-(function(){var g=document.getElementById('tex'),s='';for(var i=0;i<21;i++){var x=-120+i*12;s+='<circle cx="'+x+'" cy="11.9" r="2.2"/>';}g.innerHTML=s;})();
+(function(){var g=document.getElementById('tex'),s='';if(!g)return;for(var i=0;i<21;i++){var x=-120+i*12;s+='<circle cx="'+x+'" cy="11.9" r="2.2"/>';}g.innerHTML=s;})();
 </script>
 
 <script>
@@ -507,10 +501,17 @@ function build(){var T=THREE;
   for(j=0;j<ny;j++)for(i=0;i<nx;i++){var a=j*(nx+1)+i,b=a+1,c=a+nx+1,d=c+1;idx.push(a,b,d,a,d,c);}var ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(pos,3));ge.setAttribute('normal',new T.Float32BufferAttribute(nor,3));ge.setAttribute('uv',new T.Float32BufferAttribute(uv,2));ge.setIndex(idx);m(ge,mat,0,0,0,par);}
  function stad(x,w,h){var mg=6,r=h/2-mg;x.beginPath();x.moveTo(mg+r,mg);x.lineTo(w-mg-r,mg);x.arc(w-mg-r,h/2,r,-Math.PI/2,Math.PI/2);x.lineTo(mg+r,h-mg);x.arc(mg+r,h/2,r,Math.PI/2,Math.PI*1.5);x.fill();}
  patch(0,12.55,4.4,1.15,new T.MeshStandardMaterial({color:0xe0a070,roughness:0.75,alphaMap:atex(1024,256,stad),transparent:true,depthWrite:false,side:T.DoubleSide}),up);
- patch(0,17.0,1.6,0.5,new T.MeshStandardMaterial({color:0x3d3833,roughness:1,alphaMap:atex(512,160,stad),transparent:true,depthWrite:false,side:T.DoubleSide}),up);
+
+ [0,Math.PI].forEach(function(aa){patch(aa,16.0,1.6,0.5,new T.MeshStandardMaterial({color:0x3d3833,roughness:1,alphaMap:atex(512,160,stad),transparent:true,depthWrite:false,side:T.DoubleSide}),up);});
  patch(0,9.0,1.1,0.7,new T.MeshStandardMaterial({color:0x5b554d,roughness:1,alphaMap:atex(256,160,function(x,w){for(var k=0;k<4;k++){x.fillRect(20,14+k*38,w-40,16);}}),transparent:true,depthWrite:false,side:T.DoubleSide}),up);
  [[-2,new T.MeshPhysicalMaterial({color:0x121214,roughness:0.12,clearcoat:1})],[2,new T.MeshStandardMaterial({color:0xe8780a,emissive:0xff6a00,emissiveIntensity:0.5,roughness:0.35})]].forEach(function(e){var s=surf(e[0]/rAt(12.55),12.55,0.02),o=new T.Group();o.position.copy(s.p);o.lookAt(s.p.clone().add(s.n));var d=m(new T.SphereGeometry(0.62,32,20),e[1],0,0,0,o);d.scale.set(1,1,0.28);up.add(o);});
+(function(){
+  var yt=18;while(rAt(yt)<2.4&&yt>15)yt-=0.005;var pm=std({color:0xa9a297,roughness:0.85});
+  var pad=m(new T.TorusGeometry(rAt(yt),0.07,12,96),pm,0,yt+0.03,0,up);pad.rotation.x=Math.PI/2;
+  var pd=m(new T.CircleGeometry(0.28,28),pm,0,18.03,0,up);pd.rotation.x=-Math.PI/2;})();
  add(up,15,7.5,6.2,'Upper shell','Silicone skin over polycarbonate');
+ var ts=new T.Group();cyl(2.3,0.06,std({color:0xc9a25a,roughness:0.4,metalness:0.6}),0,16.6,0,ts,48);cyl(1.5,0.07,pcbK,0,16.66,0,ts,48);chip(0.5,0.5,0,16.75,0,ts);wire([[1.4,16.6,0],[2.2,15.6,0.3],[2.6,14.4,0.4]],0xe8e2d2,0.05,ts);
+ add(ts,2.9,16.6,2.6,'Tap sensor','Touch pad under the top of the shell');
  var sm=new T.Group();box(7.8,2.5,0.12,std({color:0x202024,roughness:0.6}),0,12.5,2.86,sm);
  var cg=new T.Group();box(2.5,0.12,2.4,pcbK,0,0,0,cg);box(1.3,0.5,1.3,ic,0,0.31,0,cg);cyl(0.55,0.8,std({color:0x101012,roughness:0.35,metalness:0.4}),0,0.9,0,cg,40);
  var kr=m(new T.TorusGeometry(0.55,0.05,10,40),std({color:0x2a2a2e,roughness:0.3,metalness:0.8}),0,1.08,0,cg);kr.rotation.x=Math.PI/2;cyl(0.37,0.04,new T.MeshPhysicalMaterial({color:0x0b1626,roughness:0.05,clearcoat:1,metalness:0.3}),0,1.31,0,cg,40);cyl(0.2,0.045,new T.MeshPhysicalMaterial({color:0x2a1a55,roughness:0.08,clearcoat:1,metalness:0.5}),0,1.312,0,cg,32);
@@ -545,7 +546,10 @@ function build(){var T=THREE;
  box(0.8,0.5,0.55,white,0.9,5.33,2.9,mb);cyl(0.28,0.6,alu,2.6,5.4,1.4,mb,24);cyl(0.27,0.02,ic,2.6,5.71,1.4,mb,24);box(0.55,0.3,0.55,std({color:0x4a4a4f,roughness:0.7}),1.3,5.25,-2.6,mb);chip(0.5,0.4,-0.4,5.14,-2.6,mb);chip(0.4,0.4,-2.9,5.14,-1.4,mb);
  for(var q3=0;q3<16;q3++){var pa=rnd()*6.28,prr=1.2+rnd()*2.6;box(0.16,0.08,0.09,q3%3?tan:ic,prr*Math.sin(pa),5.12,prr*Math.cos(pa),mb);}
  [0.5,2.6,4.7].forEach(function(aa){cyl(0.3,0.165,gold,3.9*Math.sin(aa),5,3.9*Math.cos(aa),mb,24);cyl(0.2,0.1,tin,3.9*Math.sin(aa),5.12,3.9*Math.cos(aa),mb,16);});
+ var sd=new T.Group();box(1.1,0.08,1.5,ic,0,0,0,sd);box(0.9,0.02,0.5,gold,0,0.045,0.42,sd);box(1.2,0.16,1.6,tin,0,-0.02,0,sd).scale.set(1,0.5,1);sd.position.set(-2.6,5.2,-1.9);sd.rotation.y=0.5;mb.add(sd);
  add(mb,0.2,5.1,4.5,'Main board',L('Luckfox Pico Mini','https://waveshare.com/luckfox-pico-min.htm?sku=25721')+' on a carrier board &middot; '+L('SPH0645 microphone','https://www.adafruit.com/products/3421'));
+ var lc=new T.Group(),lcm=std({color:0xb5382c,roughness:0.5});box(1.7,0.12,2.3,lcm,0,0,0,lc);box(0.9,0.1,0.9,ic,0,0.11,0.45,lc);box(1.02,0.03,0.72,tin,0,0.075,0.45,lc);box(1.1,0.2,0.34,std({color:0xf2efe8,roughness:0.6}),0,0.16,-0.78,lc);box(0.16,0.21,0.36,tin,-0.62,0.16,-0.78,lc);box(0.16,0.21,0.36,tin,0.62,0.16,-0.78,lc);passives(4,-0.6,0.9,0.4,0,0.1,lc);pins(4,-0.38,-0.2,1.0,0.254,0,lc);lc.scale.set(1.5,1.5,1.5);lc.position.set(4.6,3.5,0.6);lc.rotation.y=-0.35;
+ add(lc,-0.45,3.5,2.2,'Location chip','UWB and Bluetooth module. Finds the robot at home, no cloud');
  var bt=new T.Group(),nz=ctex(128,128,function(x){var dd=x.createImageData(128,128);for(var i=0;i<dd.data.length;i+=4){var v=110+Math.random()*36;dd.data[i]=dd.data[i+1]=dd.data[i+2]=v;dd.data[i+3]=255;}x.putImageData(dd,0,0);});
  var foil=std({color:0xcfd3d8,roughness:0.36,metalness:0.9,bumpMap:nz,bumpScale:0.012});box(6.0,0.72,5.0,foil,0,2.9,0,bt);box(6.3,0.05,5.0,foil,0,2.9,0,bt);
  var lt=ctex(512,400,function(x){x.fillStyle='#e6e8eb';x.fillRect(0,0,512,400);x.fillStyle='#1c1c1e';x.font='bold 46px Helvetica';x.fillText('3.7V  2500mAh',40,90);x.font='30px Helvetica';x.fillText('Li-Polymer   9.25Wh',40,140);x.font='bold 54px Helvetica';x.fillText('+',40,330);x.fillText('−',110,330);x.font='16px Helvetica';for(var i=0;i<5;i++)x.fillRect(40,180+i*22,300+((i*53)%120),5);});
@@ -568,7 +572,9 @@ function build(){var T=THREE;
  for(var kk=2;kk>=2;kk--){var TS=480,YS=14,pos=[],idx=[],j;for(j=0;j<=YS;j++){var y=DH*j/YS,e=Math.min(y,DH-y),bev=e<0.22?Math.pow(0.22-e,2)/0.22:0,fd=Math.min(1,e/0.3);for(i=0;i<=TS;i++){var th=2*Math.PI*i/TS,rr=DR-bev+fn[kk](th,y/DH)*fd;pos.push(rr*Math.sin(th),y,rr*Math.cos(th));}}
   for(j=0;j<YS;j++)for(i=0;i<TS;i++){var a=j*(TS+1)+i,b=a+1,c=a+TS+1,d=c+1;idx.push(a,b,d,a,d,c);}var ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(pos,3));ge.setIndex(idx);ge.computeVertexNormals();
   var dm=new T.MeshPhysicalMaterial({color:cols[kk],roughness:0.85,side:T.DoubleSide}),dg=new T.Group(),y0=-(3-kk)*DH;m(ge,dm,0,y0,0,dg);var cp=m(new T.CircleGeometry(DR-0.2,80),dm,0,y0+DH,0,dg);cp.rotation.x=-Math.PI/2;[-0.6,0.6].forEach(function(sx){var g2=m(new T.CircleGeometry(0.18,16),gold,sx,y0+DH+0.01,0,dg);g2.rotation.x=-Math.PI/2;});
-  add(dg,-15.6-(2-kk)*3.2,y0+0.7,7.7,'Dock','Textured silicone, weighted core. Two more in the box');}
+  add(dg,-18.4-(2-kk)*3.2,y0+0.7,7.7,'Dock','Textured silicone, weighted core. Two more in the box');
+  var dt=new T.Group();cyl(6.2,0.22,std({color:0x8d9096,roughness:0.45,metalness:0.9}),0,y0+0.5,0,dt,72);var co=m(new T.TorusGeometry(3.0,0.11,10,96),std({color:0xc9853a,roughness:0.35,metalness:0.8}),0,y0+0.72,0,dt);co.rotation.x=Math.PI/2;var co2=m(new T.TorusGeometry(2.6,0.11,10,96),std({color:0xc9853a,roughness:0.35,metalness:0.8}),0,y0+0.72,0,dt);co2.rotation.x=Math.PI/2;chip(0.5,0.5,0,y0+0.72,0,dt);
+  add(dt,-15.6,y0+0.6,6.4,'Dock tag and weight','A tag tells the robot which room it is in');}
  texG=new T.Group();var tn=[['Waves','Lines to trace with a fingertip'],['Ribs','Ridges to roll a thumb across'],['Raised dots','A patch to press and rub']];
  for(var k2=0;k2<3;k2++){var TS2=720,YS2=18,p2=[],i2=[],a2,b2;for(b2=0;b2<=YS2;b2++){var yy=DH*b2/YS2,ee=Math.min(yy,DH-yy),bv=ee<0.22?Math.pow(0.22-ee,2)/0.22:0,fd2=Math.min(1,ee/0.3);for(a2=0;a2<=TS2;a2++){var t2=2*Math.PI*a2/TS2,r2=DR-bv+1.5*fn[k2](t2,yy/DH)*fd2;p2.push(r2*Math.sin(t2),yy,r2*Math.cos(t2));}}
   for(b2=0;b2<YS2;b2++)for(a2=0;a2<TS2;a2++){var q0=b2*(TS2+1)+a2,q1=q0+1,q2=q0+TS2+1,q3=q2+1;i2.push(q0,q1,q3,q0,q3,q2);}var g3=new T.BufferGeometry();g3.setAttribute('position',new T.Float32BufferAttribute(p2,3));g3.setIndex(i2);g3.computeVertexNormals();
