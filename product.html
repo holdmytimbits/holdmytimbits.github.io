@@ -211,6 +211,12 @@ dl{margin:0}
 .ergo-fig{width:100%;height:auto;font-family:var(--text)}
 @media (max-width:760px){.ergo-top{grid-template-columns:1fr}.ergo-fig{max-width:300px}}
 </style>
+<style>
+@keyframes beat{0%,40%,100%{transform:scale(1)}10%{transform:scale(1.09)}20%{transform:scale(.98)}28%{transform:scale(1.06)}}
+.btn.beat{animation:beat 1.6s ease-in-out infinite;transform-origin:center}
+.btn.beat:hover,.btn.beat:focus-visible{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.btn.beat{animation:none}}
+</style>
 </head>
 <body>
 
@@ -222,7 +228,7 @@ dl{margin:0}
     <p class="price">$279 <small>target price</small></p>
     <p class="afford">Aiming to be the most affordable for caregivers of people with autism and IDD.</p>
     <p class="desc">Tomo: The Successor is a small home robot that keeps how a parent cares, in their own voice, and guides whoever steps in next.</p>
-    <div class="row left"><button class="btn" type="button" data-xv>Exploded view</button></div>
+    <div class="row left"><button class="btn beat" type="button" data-xv>Exploded view</button></div>
   </div>
   <div class="stage">
     <div class="arch"></div>
