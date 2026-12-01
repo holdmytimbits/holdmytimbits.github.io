@@ -118,3 +118,5 @@ html, body { overflow-x: clip; }
 }
 @media (min-width: 760px) { .quotes { grid-template-columns: repeat(2, 1fr); } }
 .who-said .tag { display: inline-block; margin-top: .4rem; background: var(--teal); color: #fff; font-weight: 600; font-size: .8rem; border-radius: 999px; padding: .15rem .65rem; }
+
+.fieldwork { margin-top: clamp(3rem, 7vw, 5.5rem); }
