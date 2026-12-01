@@ -36,7 +36,7 @@
     </button>
     <a class="logo-link" href="index.html" aria-label="Tomo, by Hold my Timbits: back to the start">${LOGO}</a>
     <nav class="chapters" aria-label="Pages of this site"><ol>${PAGES.map(([href, , short], i) =>
-      `<li><a href="${href}"${href === here ? ' aria-current="page"' : ""}><span class="ch-n">${i + 1}</span>${short}</a></li>`).join("")}</ol></nav>
+      `<li><a href="${href}"${href === here ? ' aria-current="page"' : ""}>${short}</a></li>`).join("")}</ol></nav>
     <nav class="site-menu" id="site-menu" hidden>
       <ol>${PAGES.map(([href, label]) => {
         const cur = href === here, subs = cur && SECTIONS[href] ? SECTIONS[href].filter(([id]) => document.querySelector(id)) : [];
