@@ -27,7 +27,7 @@
     },
     {
       id: "harsha", uni: "Rotman School of Management, University of Toronto", minds: ["Can it be built?", "What will it cost?"], name: "Harsha Varthan", role: "Project leader",
-      bio: "Project Leader II at Ontario Power Generation, delivering nuclear projects. Rotman MBA; B.Tech in Mechanical Engineering.",
+      bio: "Project Leader II at Ontario Power Generation, delivering nuclear projects. PMP; Rotman MBA; B.Tech in Mechanical Engineering.",
       from: "India", now: "Toronto, Canada", link: "https://www.linkedin.com/in/harshavarthan-pmp",
       skin: "#8E5A3B", hair: "wavy", glasses: false,
       jacket: "#3B5176", check: true, top: "#F4F1EA", legs: "#33476A", shoes: "#5A3420", watch: true,
