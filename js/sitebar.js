@@ -1,12 +1,12 @@
 /* Top bar on every page: the site menu on the left, Tomo's line logo in the middle. */
 (function () {
   const PAGES = [
-    ["index.html", "The team"],
-    ["prompt.html", "The prompt and our research"],
-    ["comic.html", "The story"],
-    ["product.html", "The product"],
-    ["business.html", "The business side"],
-    ["build.html", "How we will build it"]
+    ["index.html", "The team", "Team"],
+    ["prompt.html", "The prompt and our research", "Research"],
+    ["comic.html", "The story", "Story"],
+    ["product.html", "The product", "Product"],
+    ["business.html", "The business side", "Business"],
+    ["build.html", "How we will build it", "Build"]
   ];
   // sections of the longer pages, listed under that page in the menu
   const SECTIONS = {
@@ -35,6 +35,8 @@
       <span></span><span></span><span></span>
     </button>
     <a class="logo-link" href="index.html" aria-label="Tomo, by Hold my Timbits: back to the start">${LOGO}</a>
+    <nav class="chapters" aria-label="Pages of this site"><ol>${PAGES.map(([href, , short], i) =>
+      `<li><a href="${href}"${href === here ? ' aria-current="page"' : ""}><span class="ch-n">${i + 1}</span>${short}</a></li>`).join("")}</ol></nav>
     <nav class="site-menu" id="site-menu" hidden>
       <ol>${PAGES.map(([href, label]) => {
         const cur = href === here, subs = cur && SECTIONS[href] ? SECTIONS[href].filter(([id]) => document.querySelector(id)) : [];
@@ -42,6 +44,37 @@
       }).join("")}</ol>
     </nav>`;
   document.body.prepend(bar);
+
+  const cur = bar.querySelector('.chapters [aria-current="page"]');
+  if (cur && cur.scrollIntoView) cur.parentElement.parentElement.parentElement.scrollLeft = cur.offsetLeft - 40;
+
+  // one ending for every page: what comes next, and the way back
+  const idx = PAGES.findIndex(([h]) => h === here);
+  if (idx >= 0) {
+    const nx = PAGES[idx + 1], pv = PAGES[idx - 1];
+    const extra = here === "product.html" ? `<a class="pe-alt" href="build.html">Or skip ahead: how we will build it</a>` : "";
+    const end = document.createElement("nav");
+    end.className = "page-end"; end.setAttribute("aria-label", "Next page");
+    end.innerHTML = nx
+      ? `<p class="pe-step">Page ${idx + 1} of ${PAGES.length} done</p><a class="pe-next" href="${nx[0]}"><span>Next</span>${nx[1]} <b aria-hidden="true">→</b></a>${extra}${pv ? `<a class="pe-back" href="${pv[0]}">← Back: ${pv[1]}</a>` : ""}`
+      : `<p class="pe-step">That is all ${PAGES.length} pages. Thank you for reading.</p><a class="pe-next" href="index.html"><span>Back to the start</span>${PAGES[0][1]} <b aria-hidden="true">→</b></a><a class="pe-back" href="${pv[0]}">← Back: ${pv[1]}</a>`;
+    const foot = [...document.querySelectorAll("footer")].pop();
+    (foot ? foot.parentNode : document.body).insertBefore(end, foot || null);
+
+    if (nx) {
+      const pill = document.createElement("a");
+      pill.className = "next-pill"; pill.href = nx[0];
+      pill.innerHTML = `<span>Next</span> ${nx[1]} <b aria-hidden="true">→</b>`;
+      document.body.appendChild(pill);
+      let endSeen = false;
+      if ("IntersectionObserver" in window) new IntersectionObserver(es => { endSeen = es[0].isIntersecting; show(); }).observe(end);
+      function show() {
+        const h = document.documentElement, depth = (h.scrollTop + innerHeight) / h.scrollHeight;
+        pill.classList.toggle("on", depth > 0.7 && !endSeen);
+      }
+      addEventListener("scroll", show, { passive: true }); show();
+    }
+  }
 
   const btn = bar.querySelector(".menu-btn"), menu = bar.querySelector(".site-menu");
   function set(open) {
